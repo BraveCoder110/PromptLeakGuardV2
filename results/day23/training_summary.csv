@@ -1,0 +1,2 @@
+﻿model,model_file,training_sample_count,original_training_count,hard_negative_count,boundary_hard_positive_count,safe_count,attack_count,embedding_dimension,C,max_iter,random_state,class_weight,threshold,embedding_normalized,classifier_n_iter,classifier_classes
+hn120_bhp60,C:\Users\liyoubao\Desktop\MScAI-Project\PromptLeakGuardV2\models\day23\bge_m3_lr_hn120_bhp60.joblib,726,546,120,60,463,263,1024,1.0,1000,42,None,0.5,False,21,"0,1"

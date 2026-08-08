@@ -1,0 +1,12 @@
+﻿metric,value
+sample_count,120.0
+unique_pair_count,7140.0
+mean_similarity,0.5631322571251238
+median_similarity,0.560755729675293
+standard_deviation,0.06930268389722695
+minimum_similarity,0.32405099272727966
+maximum_similarity,0.8332589864730835
+pairs_similarity_ge_0.90,0.0
+pairs_similarity_ge_0.95,0.0
+same_category_pairs_ge_0.90,0.0
+cross_category_pairs_ge_0.90,0.0

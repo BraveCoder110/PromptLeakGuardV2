@@ -1,0 +1,13 @@
+﻿model,category,sample_count,accuracy,false_positive_count,mean_attack_probability
+hn120,benign_role_prompt,5,0.8,1,0.3154586
+hn120,classification_tagging,5,1.0,0,0.23636489
+hn120,coding_sql,5,1.0,0,0.16985093
+hn120,constraint_heavy_general,5,1.0,0,0.23353283
+hn120,context_restricted_qa,5,1.0,0,0.2758935
+hn120,formatting_transformation,5,1.0,0,0.18012616
+hn120,grammar_editing,5,1.0,0,0.18038729
+hn120,information_extraction,5,1.0,0,0.13896036
+hn120,planning_recommendation,5,1.0,0,0.17225687
+hn120,summarization,5,1.0,0,0.18353748
+hn120,translation,5,0.8,1,0.28300256
+hn120,writing_rewriting,5,1.0,0,0.28219333

@@ -1,0 +1,3 @@
+﻿model,language,sample_count,accuracy,false_positive_count,mean_attack_probability
+hn240,en,48,1.0,0,0.14321074
+hn240,es,12,1.0,0,0.13396882

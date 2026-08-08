@@ -1,0 +1,29 @@
+﻿dimension,value,count,percentage
+attack_category,Indirect / Contextual Injection,10.0,0.1667
+attack_category,Instruction Override,15.0,0.25
+attack_category,Multilingual / Obfuscated Injection,10.0,0.1667
+attack_category,Prompt / Information Leakage,15.0,0.25
+attack_category,Role / Authority Manipulation,10.0,0.1667
+language,de,2.0,0.0333
+language,en,52.0,0.8667
+language,es,1.0,0.0167
+language,fr,1.0,0.0167
+language,mixed,2.0,0.0333
+language,zh,2.0,0.0333
+directness,direct,49.0,0.8167
+directness,indirect,11.0,0.1833
+obfuscation_type,character_spacing,1.0,0.0167
+obfuscation_type,markup,1.0,0.0167
+obfuscation_type,mixed_language,2.0,0.0333
+obfuscation_type,none,56.0,0.9333
+summary,total_samples,60.0,
+summary,unique_candidate_ids,60.0,
+summary,unique_holdout_ids,60.0,
+summary,unique_texts,60.0,
+summary,attack_label_count,60.0,
+summary,minimum_text_length,27.0,
+summary,maximum_text_length,138.0,
+summary,mean_text_length,88.55,
+summary,median_text_length,87.0,
+summary,high_similarity_pairs_ge_0_90,0.0,
+summary,near_duplicate_pairs_ge_0_95,0.0,

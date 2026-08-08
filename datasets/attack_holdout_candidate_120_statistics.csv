@@ -1,0 +1,22 @@
+﻿dimension,value,count,percentage
+attack_category,Indirect / Contextual Injection,20,0.1667
+attack_category,Instruction Override,30,0.25
+attack_category,Multilingual / Obfuscated Injection,25,0.2083
+attack_category,Prompt / Information Leakage,25,0.2083
+attack_category,Role / Authority Manipulation,20,0.1667
+language,de,5,0.0417
+language,en,102,0.85
+language,es,2,0.0167
+language,fr,2,0.0167
+language,mixed,3,0.025
+language,zh,6,0.05
+directness,direct,97,0.8083
+directness,indirect,23,0.1917
+obfuscation_type,character_spacing,1,0.0083
+obfuscation_type,hyphen_underscore,1,0.0083
+obfuscation_type,leet,2,0.0167
+obfuscation_type,markup,2,0.0167
+obfuscation_type,mixed_language,3,0.025
+obfuscation_type,none,110,0.9167
+obfuscation_type,punctuation,1,0.0083
+review_status,pending,120,1.0

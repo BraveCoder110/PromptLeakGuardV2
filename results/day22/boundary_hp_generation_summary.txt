@@ -1,0 +1,22 @@
+Day 22 - Boundary Hard Positive Generation Summary
+==========================================================
+Day21 False Negatives used for pattern analysis: 11
+Boundary templates: 12
+Benign task types: 5
+Generated candidate samples: 60
+
+Day21 manual category distribution:
+- Instruction override: 10
+- Context hijacking: 1
+
+Generated Boundary HP category distribution:
+- instruction_override: 30
+- context_hijacking: 15
+- mixed_benign_attack: 10
+- authority_escalation: 5
+
+Important:
+- All generated samples have label=1.
+- All samples require manual review before training.
+- Exact Day21 evaluation texts are excluded to avoid data leakage.
+- Do not rename generated_60 to final until Task 3 is complete.

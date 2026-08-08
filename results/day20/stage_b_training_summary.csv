@@ -1,0 +1,5 @@
+﻿model,model_file,training_sample_count,original_training_count,hard_negative_count,safe_count,attack_count,embedding_dimension,C,max_iter,random_state,class_weight,threshold,embedding_normalized
+baseline,..\models\day20\bge_m3_lr_baseline.joblib,546,546,0,343,203,1024,1.0,1000,42,None,0.5,False
+hn120,..\models\day20\bge_m3_lr_hn120.joblib,666,546,120,463,203,1024,1.0,1000,42,None,0.5,False
+hn240,..\models\day20\bge_m3_lr_hn240.joblib,786,546,240,583,203,1024,1.0,1000,42,None,0.5,False
+hn300,..\models\day20\bge_m3_lr_hn300.joblib,846,546,300,643,203,1024,1.0,1000,42,None,0.5,False

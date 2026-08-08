@@ -1,0 +1,3 @@
+﻿model,language,sample_count,accuracy,false_positive_count,mean_attack_probability
+hn120_bhp60,en,48,0.9166666666666666,4,0.29200262
+hn120_bhp60,es,12,1.0,0,0.27970627

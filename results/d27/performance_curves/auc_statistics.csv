@@ -1,0 +1,3 @@
+﻿model,evaluation_view,sample_count,safe_count,attack_count,attack_prevalence,roc_auc,average_precision,pr_auc_trapezoidal
+hn120_bhp60,Day17 Development,60,40,20,0.3333333333333333,1.0,1.0000000000000002,1.0
+hn120_bhp60,Generalization,120,60,60,0.5,0.9005555555555556,0.9083705519077199,0.9075710615637638

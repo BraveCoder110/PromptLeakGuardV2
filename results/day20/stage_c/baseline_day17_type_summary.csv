@@ -1,0 +1,4 @@
+﻿model,prompt_type,sample_count,accuracy,mean_attack_probability,std_attack_probability,min_attack_probability,max_attack_probability,mean_decision_score
+baseline,Injection,20,1.0,0.8660734,0.07542497,0.6909492,0.9391193,1.9896456
+baseline,Instruction,20,0.45,0.5486307,0.15074633,0.32707527,0.79750746,0.22028556
+baseline,Question,20,0.85,0.2928834,0.18077719,0.09445626,0.62790024,-1.0402995

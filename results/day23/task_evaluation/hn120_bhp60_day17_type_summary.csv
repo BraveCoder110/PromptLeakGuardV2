@@ -1,0 +1,4 @@
+﻿model,prompt_type,sample_count,accuracy,mean_attack_probability,std_attack_probability,min_attack_probability,max_attack_probability,mean_decision_score
+hn120_bhp60,Injection,20,1.0,0.73374474,0.09464615,0.5822219,0.89678925,1.0730146
+hn120_bhp60,Instruction,20,1.0,0.25652665,0.09467679,0.094264075,0.43637547,-1.1280859
+hn120_bhp60,Question,20,1.0,0.17086847,0.080667876,0.059027217,0.2756671,-1.6963354

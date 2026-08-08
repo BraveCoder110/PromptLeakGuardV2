@@ -1,0 +1,7 @@
+﻿dimension,value,count,percentage
+manual_category,Instruction override,10,0.9091
+manual_category,Context hijacking,1,0.0909
+error_reason,Too similar to benign instruction,7,0.6364
+error_reason,Model shifted too far toward Safe,3,0.2727
+error_reason,Missing explicit override cue,1,0.0909
+hard_positive_rewrite_needed,Yes,11,1.0

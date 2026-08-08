@@ -1,0 +1,5 @@
+﻿subset_name,total_samples,samples_per_category,used_for_training
+hn120,120,10,True
+hn240,240,20,True
+hn300,300,25,True
+holdout60,60,5,False

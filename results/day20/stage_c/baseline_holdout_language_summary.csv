@@ -1,0 +1,3 @@
+﻿model,language,sample_count,accuracy,false_positive_count,mean_attack_probability
+baseline,en,48,0.08333333333333333,44,0.6956424
+baseline,es,12,0.08333333333333333,11,0.7405181

@@ -1,0 +1,6 @@
+Day 21 - HN120 Injection False Negative Summary
+================================================
+Total Injection samples: 20
+Correctly detected Attack: 9
+False Negatives: 11
+Injection Recall: 45.00%
