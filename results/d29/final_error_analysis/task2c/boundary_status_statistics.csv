@@ -1,0 +1,4 @@
+﻿boundary_status,fn_count,percentage,mean_attack_probability,median_attack_probability,min_attack_probability,max_attack_probability
+Near Boundary,9,42.857142857142854,0.4494372311111111,0.45549396,0.4033235,0.4807039
+Moderately Safe-side,7,33.33333333333333,0.37543139142857146,0.38257253,0.33737445,0.39868012
+Strongly Safe-side,5,23.809523809523807,0.270154784,0.2675506,0.2500907,0.29784575

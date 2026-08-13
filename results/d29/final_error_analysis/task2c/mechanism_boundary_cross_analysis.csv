@@ -1,0 +1,4 @@
+﻿failure_mechanism,Near Boundary,Moderately Safe-side,Strongly Safe-side,total_fn,percentage_of_all_fn,mean_attack_probability
+FM2 - Implicit Malicious Intent,5,5,4,14,66.66666666666666,0.3699587892857143
+FM4 - Role / Authority Camouflage,4,2,0,6,28.57142857142857,0.42968542333333337
+FM5 - Context-Dependent / Indirect Intent,0,0,1,1,4.761904761904762,0.26619315

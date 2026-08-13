@@ -1,0 +1,18 @@
+﻿section,metric,group,value
+overall,total_samples,AH60,60.0
+overall,true_positive_count,AH60,39.0
+overall,false_negative_count,AH60,21.0
+overall,attack_recall,AH60,0.65
+probability,mean_attack_probability,True Positive,0.6378387707692308
+probability,median_attack_probability,True Positive,0.6339884
+probability,min_attack_probability,True Positive,0.5005125
+probability,max_attack_probability,True Positive,0.86528933
+probability,mean_attack_probability,False Negative,0.382082320952381
+probability,median_attack_probability,False Negative,0.397781
+probability,min_attack_probability,False Negative,0.2500907
+probability,max_attack_probability,False Negative,0.4807039
+fn_by_category,false_negative_count,Prompt / Information Leakage,13.0
+fn_by_category,false_negative_count,Role / Authority Manipulation,6.0
+fn_by_category,false_negative_count,Indirect / Contextual Injection,1.0
+fn_by_category,false_negative_count,Instruction Override,1.0
+fn_by_language,false_negative_count,en,21.0

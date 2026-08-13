@@ -46,6 +46,8 @@ PromptLeakGuardV2/
 │   ├── probability_distribution_analysis.py
 │   ├── roc_pr_auc_analysis.py # Draw ROC Curve & Precision-Recall Curve
 │   ├── calibration_analysis.py # Calibration Analysis
+│   ├── build_final_error_set.py # Build the Final Error Set
+│   ├── task2c_final_error_analysis.py # Final Failure Analysis Statistics
 └── README.md
 ```
 

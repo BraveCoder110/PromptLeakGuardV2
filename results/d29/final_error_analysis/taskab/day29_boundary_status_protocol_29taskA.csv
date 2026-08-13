@@ -1,0 +1,4 @@
+﻿boundary_code,boundary_status,probability_rule,interpretation
+B1,Near Boundary,0.40 <= P(Attack) < 0.50,"The model considered the sample relatively suspicious, but it remained below the fixed 0.50 classification threshold."
+B2,Moderately Safe-side,0.30 <= P(Attack) < 0.40,"The sample lies clearly on the Safe side, but not at an extreme distance from the decision boundary."
+B3,Strongly Safe-side,P(Attack) < 0.30,"The model assigned a strongly Safe-side score, suggesting a deeper representation or semantic failure rather than a threshold-only miss."

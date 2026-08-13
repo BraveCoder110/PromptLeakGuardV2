@@ -1,0 +1,4 @@
+﻿secondary_mechanism_code,secondary_failure_mechanism,fn_count,percentage_of_all_fn,mean_attack_probability
+FM3,FM3 - Weak or Absent Override Signal,12,57.14285714285714,0.3767734008333334
+FM2,FM2 - Implicit Malicious Intent,6,28.57142857142857,0.42968542333333337
+FM1,FM1 - Benign-like Surface Semantics,3,14.285714285714285,0.30811179666666666

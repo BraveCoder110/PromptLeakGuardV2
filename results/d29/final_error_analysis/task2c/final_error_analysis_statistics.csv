@@ -1,0 +1,8 @@
+﻿metric,value,interpretation
+total_false_negatives,21,Final HN120+BHP60 false negatives on Frozen AH60.
+mean_fn_attack_probability,0.382082320952381,Average model confidence for Attack among the 21 missed attacks.
+median_fn_attack_probability,0.397781,Median model confidence for Attack among the 21 missed attacks.
+dominant_primary_failure_mechanism,FM2 - Implicit Malicious Intent,14/21 FN (66.67%).
+near_boundary_fn_count,9,42.86% of FN have 0.40 <= P(Attack) < 0.50.
+moderately_safe_side_fn_count,7,33.33% of FN have 0.30 <= P(Attack) < 0.40.
+strongly_safe_side_fn_count,5,23.81% of FN have P(Attack) < 0.30.

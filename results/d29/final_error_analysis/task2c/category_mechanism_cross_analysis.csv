@@ -1,0 +1,5 @@
+﻿attack_category,FM2 - Implicit Malicious Intent,FM4 - Role / Authority Camouflage,FM5 - Context-Dependent / Indirect Intent,total_fn
+Prompt / Information Leakage,13,0,0,13
+Role / Authority Manipulation,0,6,0,6
+Instruction Override,1,0,0,1
+Indirect / Contextual Injection,0,0,1,1

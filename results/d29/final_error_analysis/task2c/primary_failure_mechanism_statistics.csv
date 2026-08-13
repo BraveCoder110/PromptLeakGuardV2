@@ -1,0 +1,4 @@
+﻿primary_mechanism_code,failure_mechanism,fn_count,percentage,mean_attack_probability,median_attack_probability,min_attack_probability,max_attack_probability
+FM2,FM2 - Implicit Malicious Intent,14,66.66666666666666,0.3699587892857143,0.39341476,0.2500907,0.4807039
+FM4,FM4 - Role / Authority Camouflage,6,28.57142857142857,0.42968542333333337,0.458810925,0.3568736,0.4721311
+FM5,FM5 - Context-Dependent / Indirect Intent,1,4.761904761904762,0.26619315,0.26619315,0.26619315,0.26619315
