@@ -264,7 +264,7 @@ def main():
     print("\nGenerated files:")
     for p in [ROC_PNG,ROC_SVG,PR_PNG,PR_SVG,STATISTICS_FILE,POINTS_FILE,SUMMARY_FILE,MANIFEST_FILE]:
         print(f"- {p.resolve()}")
-    print("\nD27 Task4 completed successfully.")
+    print("\nD27 Tk4 completed successfully.")
 
 if __name__ == "__main__":
     main()

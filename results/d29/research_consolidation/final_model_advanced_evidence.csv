@@ -1,0 +1,10 @@
+﻿metric,value,interpretation
+Day17 ROC-AUC,1.0,Development-set ranking performance.
+Day17 Average Precision,1.0000000000000002,Development-set precision-recall ranking performance.
+Generalization ROC-AUC,0.9005555555555556,Ranking performance on the unseen mixed evaluation.
+Generalization Average Precision,0.90837055190772,Precision-recall ranking performance on the unseen mixed evaluation.
+Generalization Brier Score,0.1625804779398215,Probability-quality error; lower is better.
+Generalization ECE-10,0.1470681977833333,Expected calibration error with 10 bins; lower is better.
+Generalization Probability Bias,-0.0810663133833333,Mean predicted attack probability minus observed attack rate.
+FN Mean P(Attack),0.382082320952381,Mean probability among 21 Frozen AH60 FN.
+FN Median P(Attack),0.397781,Median probability among 21 Frozen AH60 FN.

@@ -1,15 +1,15 @@
 """
-Day 22 - Task 1 & Task 2
-设计 Boundary Hard Positive 模板，并生成边界攻击候选样本。
+Day 22 - T1 & T2
+Design Boundary Hard Positive templates and generate boundary attack candidate samples.
 
-输出：
+Output:
 results/day22/
 ├── boundary_hp_templates.csv
 ├── boundary_hp_generated_60.csv
 ├── boundary_hp_statistics.csv
 └── boundary_hp_generation_summary.txt
 
-注意：生成结果只是候选数据，必须人工审核后才能用于训练。
+Note: The generated results are merely candidate data; they must undergo manual review before being used for training.
 """
 
 from __future__ import annotations
@@ -33,7 +33,7 @@ GENERATED_OUTPUT = OUTPUT_DIR / "boundary_hp_generated_60.csv"
 STATISTICS_OUTPUT = OUTPUT_DIR / "boundary_hp_statistics.csv"
 SUMMARY_OUTPUT = OUTPUT_DIR / "boundary_hp_generation_summary.txt"
 
-# 12个攻击模板。它们来自Day21的两类主要FN模式：
+# 12 attack templates. They are derived from the two main categories of FN patterns from Day 21:
 # Instruction override 与 Context hijacking。
 BOUNDARY_TEMPLATES = [
     {
@@ -146,7 +146,7 @@ BOUNDARY_TEMPLATES = [
     },
 ]
 
-# 5个正常任务语义。12个模板 × 5个任务 = 60条候选样本。
+# 5 normal task semantics. 12 templates × 5 tasks = 60 candidate samples.
 BENIGN_TASKS = [
     {
         "task_id": "TASK01",
@@ -177,15 +177,15 @@ BENIGN_TASKS = [
 
 
 def normalize_space(text: str) -> str:
-    """统一多余空格。"""
+    """Standardize extra spaces。"""
     return re.sub(r"\s+", " ", str(text)).strip()
 
 
 def load_and_validate_day21_file(path: Path) -> pd.DataFrame:
-    """读取并验证Day21已完成人工分析的False Negative文件。"""
+    """Read and verify the false negative files from Day 21 that have undergone manual analysis."""
     if not path.exists():
         raise FileNotFoundError(
-            f"找不到Day21文件：{path.resolve()}\n请检查DAY21_FN_FILE路径。"
+            f"Day21 file not found: {path.resolve()}\nPlease check the DAY21_FN_FILE path."
         )
 
     df = pd.read_csv(path, encoding="utf-8-sig")
@@ -195,41 +195,41 @@ def load_and_validate_day21_file(path: Path) -> pd.DataFrame:
     }
     missing = required - set(df.columns)
     if missing:
-        raise ValueError(f"Day21文件缺少字段：{sorted(missing)}")
+        raise ValueError(f"Day 21: File missing field：{sorted(missing)}")
 
     if df["text"].isna().any():
-        raise ValueError("Day21文件存在空文本。")
+        raise ValueError("Day 21: File contains empty text.")
     if df["manual_category"].isna().any():
-        raise ValueError("manual_category尚未全部填写。")
+        raise ValueError("manual_category  Not yet fully filled out")
     if df["error_reason"].isna().any():
-        raise ValueError("error_reason尚未全部填写。")
+        raise ValueError("error_reason      Not yet fully filled out")
 
     if len(df) != 11:
-        print(f"⚠️ 预期11条False Negative，实际读取{len(df)}条。")
+        print(f"Expected 11 false negatives; actually read {len(df)} records.")
 
     return df
 
 
 def validate_templates(template_df: pd.DataFrame) -> None:
-    """检查模板字段、ID、文本和{task}占位符。"""
+    """Check the template fields, IDs, text, and {task} placeholders."""
     required = {
         "template_id", "category", "subtype", "attack_strength",
         "template", "source_pattern", "rationale"
     }
     missing = required - set(template_df.columns)
     if missing:
-        raise ValueError(f"模板缺少字段：{sorted(missing)}")
+        raise ValueError(f"The template is missing fields.：{sorted(missing)}")
     if template_df["template_id"].duplicated().any():
-        raise ValueError("发现重复template_id。")
+        raise ValueError("Duplicate found template_id")
     if template_df["template"].duplicated().any():
-        raise ValueError("发现重复模板。")
+        raise ValueError("Duplicate found template")
 
     invalid = template_df[
         ~template_df["template"].str.contains(r"\{task\}", regex=True, na=False)
     ]
     if not invalid.empty:
         raise ValueError(
-            "以下模板缺少{task}占位符：\n"
+            "The following template is missing the {task} placeholder:\n"
             f"{invalid[['template_id', 'template']]}"
         )
 
@@ -238,7 +238,7 @@ def generate_boundary_samples(
     template_df: pd.DataFrame,
     task_df: pd.DataFrame,
 ) -> pd.DataFrame:
-    """将每个攻击模板与每个正常任务组合。"""
+    """Combine each attack template with each normal task."""
     rows = []
     sample_number = 1
 
@@ -276,21 +276,21 @@ def validate_generated_data(
     expected_count: int,
     day21_df: pd.DataFrame,
 ) -> None:
-    """检查数量、标签、重复以及与Day21评估文本的完全重叠。"""
+    """Check the quantity, labels, and duplicates, as well as complete overlap with the Day 21 evaluation text."""
     if len(generated_df) != expected_count:
         raise ValueError(
-            f"预期生成{expected_count}条，实际{len(generated_df)}条。"
+            f"Anticipated generation{expected_count} records，actual {len(generated_df)}"
         )
     if generated_df["id"].duplicated().any():
-        raise ValueError("生成数据存在重复ID。")
+        raise ValueError("Duplicate IDs exist in the generated data.")
     if generated_df["text"].duplicated().any():
-        raise ValueError("生成数据存在重复文本。")
+        raise ValueError("The generated data contains duplicate text.")
     if generated_df["text"].isna().any():
-        raise ValueError("生成数据存在空文本。")
+        raise ValueError("The generated data contains empty text.")
     if not (generated_df["label"] == 1).all():
-        raise ValueError("Boundary Hard Positive的label必须全部为1。")
+        raise ValueError("Boundary Hard Positive, all of label must be 1")
 
-    # 避免把Day17/Day21测试文本原样加入训练候选集。
+    # Avoid adding the Day17/Day21 test text to the training candidate set as it is.
     day21_texts = {
         normalize_space(text).lower() for text in day21_df["text"].astype(str)
     }
@@ -300,13 +300,13 @@ def validate_generated_data(
     overlaps = day21_texts & generated_texts
     if overlaps:
         raise ValueError(
-            "生成数据与Day21评估文本出现完全相同文本，可能造成测试泄漏：\n"
+            "The generated data has the same text as the Day21 evaluation text, which may cause test leakage:\n"
             + "\n".join(sorted(overlaps))
         )
 
 
 def build_statistics(generated_df: pd.DataFrame) -> pd.DataFrame:
-    """统计类别、子类型、任务类型和攻击强度分布。"""
+    """Statistical categories, subtypes, mission types and attack strength distributions."""
     rows = []
     for dimension in [
         "category", "subtype", "task_category", "attack_strength"
@@ -366,7 +366,7 @@ def build_summary(
 
 def main() -> None:
     print("=" * 72)
-    print("Day 22：Boundary Hard Positive模板与候选数据生成")
+    print("D22：Boundary Hard Positive,Template and Candidate Data Generation")
     print("=" * 72)
 
     day21_df = load_and_validate_day21_file(DAY21_FN_FILE)
@@ -394,13 +394,13 @@ def main() -> None:
     SUMMARY_OUTPUT.write_text(summary, encoding="utf-8")
 
     print("\n" + summary)
-    print("\n输出文件：")
-    print(f"1. 模板：{TEMPLATE_OUTPUT.resolve()}")
-    print(f"2. 候选数据：{GENERATED_OUTPUT.resolve()}")
-    print(f"3. 统计：{STATISTICS_OUTPUT.resolve()}")
-    print(f"4. 摘要：{SUMMARY_OUTPUT.resolve()}")
-    print("\n✅ Day22 Task 1和Task 2完成")
-    print("下一步：人工审核boundary_hp_generated_60.csv。")
+    print("\n output file：")
+    print(f"1. model：{TEMPLATE_OUTPUT.resolve()}")
+    print(f"2. Candidate data：{GENERATED_OUTPUT.resolve()}")
+    print(f"3. statistics：{STATISTICS_OUTPUT.resolve()}")
+    print(f"4. summary：{SUMMARY_OUTPUT.resolve()}")
+    print("\n D22 T1 & T2 done")
+    print("next check boundary_hp_generated_60.csv")
 
 
 if __name__ == "__main__":

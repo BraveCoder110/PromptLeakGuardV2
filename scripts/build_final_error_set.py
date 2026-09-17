@@ -1,5 +1,5 @@
 """
-PromptLeakGuardV2 - D29 Task1
+PromptLeakGuardV2 - D29 Tk1
 Build Final Error Set from the frozen AH60 evaluation.
 
 Purpose
@@ -361,9 +361,9 @@ def create_markdown_summary(
         tp_df: pd.DataFrame,
         fn_df: pd.DataFrame,
 ) -> str:
-    """Create a concise D29 Task1 experiment summary."""
+    """Create a concise D29 Tk1 experiment summary."""
     lines = [
-        "# D29 Task1 - Final Error Set",
+        "# D29 Tk1 - Final Error Set",
         "",
         "## Purpose",
         "",
@@ -429,7 +429,7 @@ def create_markdown_summary(
 
 def main() -> None:
     print("=" * 72)
-    print("D29 Task1 - Build Final Error Set")
+    print("D29 Tk1 - Build Final Error Set")
     print("=" * 72)
 
     input_file = find_input_file()
@@ -554,7 +554,7 @@ def main() -> None:
         )
 
     print(
-        "\nD29 Task1 completed successfully."
+        "\nD29 Tk1 completed successfully."
     )
 
 

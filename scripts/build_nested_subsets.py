@@ -84,7 +84,7 @@ def build_nested_subset(train_df: pd.DataFrame, per_category: int) -> pd.DataFra
     for category, group in train_df.groupby("category", sort=True):
         ordered = group.sort_values("id").reset_index(drop=True)
         if len(ordered) < per_category:
-            raise ValueError(f"category{category} less than {per_category}。")
+            raise ValueError(f"category{category} less than {per_category}")
         parts.append(ordered.iloc[:per_category].copy())
 
     result = pd.concat(parts, ignore_index=True)

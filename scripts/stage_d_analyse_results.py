@@ -80,11 +80,11 @@ def load_results() -> pd.DataFrame:
     missing = required_columns - set(df.columns)
     if missing:
         raise ValueError(
-            f"结果表缺少字段：{sorted(missing)}"
+            f"The result table is missing fields：{sorted(missing)}"
         )
 
     if "baseline" not in set(df["model"]):
-        raise ValueError("结果表中没有baseline。")
+        raise ValueError("There is no baseline in the result table")
 
     return df
 
@@ -135,7 +135,7 @@ def add_analysis_columns(
         - baseline["q_to_i_probability_gap"]
     )
 
-    # Baseline仅作为参照，不标记为改进成功
+    # Baseline is only used as a reference and is not marked as a successful improvement
     result["meets_success_criteria"] = (
         (result["model"] != "baseline")
         & (

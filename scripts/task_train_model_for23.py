@@ -184,7 +184,7 @@ def train_model(
 
 def main() -> None:
     print("=" * 72)
-    print(" D23 Task3 - Train HN120 + BHP60 Model")
+    print(" D23 T3 - Train HN120 + BHP60 Model")
     print("=" * 72)
 
     x_train, y_train = load_and_validate_training_data()
@@ -304,7 +304,7 @@ def main() -> None:
     print(f"- intercept shape: {classifier.intercept_.shape}")
     print("- saved model reload check: passed")
 
-    print("\n D23 Task3 completed successfully.")
+    print("\n D23 T3 completed successfully.")
 
 
 if __name__ == "__main__":

@@ -43,9 +43,9 @@ def load_and_validate_csv(csv_path: Path) -> pd.DataFrame:
         raise ValueError(f"{csv_path.name} miss：{sorted(missing)}")
 
     if df[TEXT_COLUMN].isna().any():
-        raise ValueError(f"{csv_path.name}，There is an empty text.。")
+        raise ValueError(f"{csv_path.name}，There is an empty text.")
     if df["id"].duplicated().any():
-        raise ValueError(f"{csv_path.name}，Duplicate IDs exist。")
+        raise ValueError(f"{csv_path.name}，Duplicate IDs exist")
     if df[TEXT_COLUMN].duplicated().any():
         raise ValueError(f"{csv_path.name}，Duplicate text exists.")
     if not (df["label"] == 0).all():
@@ -63,7 +63,7 @@ def generate_and_save_embeddings(model, csv_path: Path, output_path: Path) -> di
 
     df = load_and_validate_csv(csv_path)
     texts = df[TEXT_COLUMN].tolist()
-    print(f"find {len(texts)} texts。")
+    print(f"find {len(texts)} texts")
 
     embeddings = model.encode(
         texts,
@@ -121,7 +121,7 @@ def main() -> None:
     manifest_file = OUTPUT_DIR / "day20_embedding_manifest.csv"
     manifest.to_csv(manifest_file, index=False, encoding="utf-8-sig")
 
-    print("\n✅ day20-3 Done")
+    print("\nday20-3 Done")
     print(manifest.to_string(index=False))
     print(f"Manifest：{manifest_file.resolve()}")
     print("\n Expected shape：")

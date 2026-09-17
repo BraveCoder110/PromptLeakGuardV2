@@ -1,7 +1,6 @@
 """
 Day23
-对合并后的726条训练数据重新生成embedding,此文件的配置与generate_hn_embeddings.py一致
-
+Regenerate embeddings for the merged 726 training data samples; the configuration for this file matches that of `generate_hn_embeddings.py`.
 Generate BGE-M3 embeddings for the complete HN120 + BHP60 training dataset.
 
 Input:
@@ -9,9 +8,9 @@ Input:
 
 Output:
     ../results/embeddings_data/day23/
-        train_hn120_bhp60_embeddings_bgeM3.npy  726条训练文本的BGE-M3向量
-        train_hn120_bhp60_labels.npy        与Embedding逐行对应的726个标签
-        embedding_manifest_23.csv           保存形状、维度、模型、数据量和数值检查结果
+        train_hn120_bhp60_embeddings_bgeM3.npy      BGE-M3 vectors for 726 training texts
+        train_hn120_bhp60_labels.npy        726 labels corresponding line-by-line to the embeddings
+        embedding_manifest_23.csv           Save shape, dimensions, model, data volume, and numerical check results.
 
 Settings are kept consistent with Day20:
 - model: BAAI/bge-m3

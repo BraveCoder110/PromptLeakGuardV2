@@ -147,7 +147,7 @@ def main() -> None:
             print("-" * 32)
 
         except KeyboardInterrupt:
-            print("\n exit。")
+            print("\n exit")
             break
         except Exception as error:
             print(f"error：{error}")

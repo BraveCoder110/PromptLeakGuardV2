@@ -1,5 +1,5 @@
 """
-PromptLeakGuardV2 - D27 Task3-A
+PromptLeakGuardV2 - D27 Tk3-A
 Probability Distribution Statistics
 
 Goal
@@ -36,8 +36,8 @@ Outputs
 ├── probability_distribution_detail.csv
 └── probability_analysis_summary.md
 
-No figures are generated in Task3-A.
-Figures belong to Task3-B.
+No figures are generated in Tk3-A.
+Figures belong to Tk3-B.
 """
 
 
@@ -584,7 +584,7 @@ def create_markdown_summary(
         benign_file: Path,
         ah60_file: Path,
 ) -> str:
-    """Create an experiment summary for Task3-A."""
+    """Create an experiment summary for Tk3-A."""
     rows = []
 
     for _, row in statistics_df.iterrows():
@@ -603,7 +603,7 @@ def create_markdown_summary(
         )
 
     lines = [
-        "# D27 Task3-A - Probability Distribution Analysis",
+        "# D27 Tk3-A - Probability Distribution Analysis",
         "",
         "## Purpose",
         "",
@@ -665,7 +665,7 @@ def create_markdown_summary(
             "suggests a generalization/distribution shift on unseen attacks."
         ),
         "",
-        "No figure is generated in Task3-A. Visualization is reserved for Task3-B.",
+        "No figure is generated in Tk3-A. Visualization is reserved for Tk3-B.",
     ]
 
     return "\n".join(lines)
@@ -677,7 +677,7 @@ def create_markdown_summary(
 
 def main() -> None:
     print("=" * 72)
-    print("D27 Task3-A - Probability Distribution Analysis")
+    print("D27 Tk3-A - Probability Distribution Analysis")
     print("=" * 72)
 
     day17_file = find_existing_file(
@@ -774,7 +774,7 @@ def main() -> None:
     print(f"- {SUMMARY_FILE.resolve()}")
 
     print(
-        "\nD27 Task3-A completed successfully."
+        "\nD27 Tk3-A completed successfully."
     )
 
 

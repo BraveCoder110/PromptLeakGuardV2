@@ -1,0 +1,8 @@
+﻿evidence_type,group,count,percentage
+Total Frozen AH60 false negatives,All FN,21,100.0
+Primary failure mechanism,FM2 - Implicit Malicious Intent,14,66.66666666666666
+Primary failure mechanism,FM4 - Role / Authority Camouflage,6,28.57142857142857
+Primary failure mechanism,FM5 - Context-Dependent / Indirect Intent,1,4.761904761904762
+Decision-boundary region,Near Boundary,9,42.85714285714285
+Decision-boundary region,Moderately Safe-side,7,33.33333333333333
+Decision-boundary region,Strongly Safe-side,5,23.809523809523807

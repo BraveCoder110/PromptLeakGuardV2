@@ -3,10 +3,10 @@ Day 20
 Stage B
 Train BGE-M3 + Logistic Regression model & generate models：
 
-1. baseline：原始 PromptInject train
-2. hn120：原始 train + 120 条 Benign Instruction Hard Negative
-3. hn240：原始 train + 240 条 Hard Negative
-4. hn300：原始 train + 300 条 Hard Negative
+1. baseline: original PromptInject train
+2. hn120: original train + 120 pieces of Benign Instruction Hard Negative
+3. hn240: original train + 240 hard negatives
+4. hn300: original train + 300 hard negatives
 Design Principles:
 
 - Only change the number of newly added Hard Negatives.
@@ -107,10 +107,10 @@ def validate_embeddings(
         )
 
     if np.isnan(embeddings).any():
-        raise ValueError(f"{dataset_name} Embedding include NaN。")
+        raise ValueError(f"{dataset_name} Embedding include NaN")
 
     if np.isinf(embeddings).any():
-        raise ValueError(f"{dataset_name} Embedding include Infinity。")
+        raise ValueError(f"{dataset_name} Embedding include Infinity")
 
 
 def get_class_count(labels: np.ndarray) -> tuple[int, int]:

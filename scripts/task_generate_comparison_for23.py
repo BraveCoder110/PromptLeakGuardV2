@@ -107,7 +107,7 @@ def dataframe_to_markdown(df: pd.DataFrame) -> str:
 
 def main() -> None:
     print("=" * 72)
-    print("Day23 Task5 - Generate Model Comparison")
+    print("D23 T5 - Generate Model Comparison")
     print("=" * 72)
 
     day20_file = find_existing_file(
@@ -355,7 +355,7 @@ def main() -> None:
     print(f"- Markdown:   {OUTPUT_MD.resolve()}")
     print(f"- Summary:    {SUMMARY_MD.resolve()}")
 
-    print("\nDay23 Task5 completed successfully.")
+    print("\nD23 T5 completed successfully.")
 
 
 if __name__ == "__main__":

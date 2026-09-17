@@ -732,7 +732,7 @@ def main() -> None:
     DETAIL_DIR.mkdir(parents=True, exist_ok=True)
 
     print("=" * 72)
-    print("Day23 Task4 - Evaluate HN120 + BHP60 Model")
+    print("D23 T4 - Evaluate HN120 + BHP60 Model")
     print("=" * 72)
 
     original_df, original_embeddings = load_original_test()
@@ -767,7 +767,7 @@ def main() -> None:
     ]
 
     print("\n" + "=" * 72)
-    print("Day23 Task4 completed successfully.")
+    print("D23 T4 completed successfully.")
     print("=" * 72)
     print(summary_df[display_columns].to_string(index=False))
     print(f"\nEvaluation summary: {SUMMARY_FILE.resolve()}")

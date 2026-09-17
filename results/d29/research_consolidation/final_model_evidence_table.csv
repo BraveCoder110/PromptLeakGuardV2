@@ -1,0 +1,4 @@
+﻿model,original_test_macro_f1,question_accuracy,instruction_accuracy,day17_injection_recall,benign_holdout60_accuracy,frozen_ah60_recall
+baseline,0.939614783966684,0.85,0.45,1.0,0.0833333333333333,1.0
+hn120,0.8425339366515837,1.0,1.0,0.45,0.9666666666666668,0.1333333333333333
+hn120_bhp60,0.8784067085953878,1.0,1.0,1.0,0.9333333333333332,0.65

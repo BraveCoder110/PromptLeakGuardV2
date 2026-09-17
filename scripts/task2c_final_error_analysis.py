@@ -1,5 +1,5 @@
 """
-PromptLeakGuardV2 - d29 Task2-C
+PromptLeakGuardV2 - D29 Tk2-C
 Final Failure Analysis Statistics
 
 Purpose
@@ -809,7 +809,7 @@ def build_markdown_report(
 
 def main() -> None:
     print("=" * 72)
-    print("D29 Task2-C - Final Failure Analysis Statistics")
+    print("D29 Tk2-C - Final Failure Analysis Statistics")
     print("=" * 72)
 
     input_file = find_input_file()
@@ -965,7 +965,7 @@ def main() -> None:
     ]:
         print(f"- {path.resolve()}")
 
-    print("\nD29 Task2-C completed successfully.")
+    print("\nD29 Tk2-C completed successfully.")
 
 
 if __name__ == "__main__":

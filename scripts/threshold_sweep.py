@@ -1,5 +1,5 @@
 """
-D27 Task1
+D27 Tk1
 Threshold Sweep for PromptLeakGuard V2 (HN120+BHP60)
 
 Goal
@@ -426,13 +426,13 @@ def create_summary(
         day17_file: Path,
         benign_file: Path,
 ) -> str:
-    """Create a readable Task1 report without selecting a threshold yet."""
+    """Create a readable Tk1 report without selecting a threshold yet."""
     best_balanced_row = sweep_df.loc[
         sweep_df["balanced_dev_score"].idxmax()
     ]
 
     lines = [
-        "# D27 Task1 - Threshold Sweep Summary",
+        "# D27 Tk1 - Threshold Sweep Summary",
         "",
         "## Purpose",
         "",
@@ -455,7 +455,7 @@ def create_summary(
         "## Important rule",
         "",
         (
-            "This Task1 report does not choose the final threshold. "
+            "This Tk1 report does not choose the final threshold. "
             "Threshold selection must follow the predeclared rule in "
             "D27 Task2."
         ),
@@ -497,7 +497,7 @@ def create_summary(
 
 def main() -> None:
     print("=" * 72)
-    print("D27 Task1 - Threshold Sweep")
+    print("D27 Tk1 - Threshold Sweep")
     print("=" * 72)
 
     day17_file = find_existing_file(
@@ -570,7 +570,7 @@ def main() -> None:
     print(f"- {OUTPUT_MD.resolve()}")
 
     print(
-        "\nD27 Task1 completed successfully."
+        "\nD27 Tk1 completed successfully."
     )
     print(
         "Do not choose a new threshold yet; "
