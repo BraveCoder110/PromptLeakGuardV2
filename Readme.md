@@ -45,6 +45,13 @@ PromptLeakGuardV2/
 │   ├── build_final_error_set.py # Build the Final Error Set
 │   ├── task2c_final_error_analysis.py # Final Failure Analysis Statistics
 │   ├── final_research_consolidation.py # Final Research Consolidation
+│   ├── build_bhp60_only_training_set.py # Build the BHP60-only training set  experience startt
+│   ├── generate_bhp60_only_embeddings.py # Generate BGE-M3 embeddings for the BHP60-only ablation training set.
+│   ├── train_bhp60_only_lr.py # Train the BHP60-only Logistic Regression ablation model.
+│   ├── evaluate_bhp60_only.py # Evaluate the BHP60-only ablation model on the same three datasets used in Day23.
+│   ├── evaluate_bhp60_only_ah60.py # Evaluate the frozen BHP60-only ablation model on the already-frozen AH60.
+│   ├── .py #
+│   ├── .py # 
 └── README.md
 ```
 

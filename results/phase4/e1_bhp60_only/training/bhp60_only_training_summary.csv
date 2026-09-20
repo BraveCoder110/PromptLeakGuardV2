@@ -1,0 +1,2 @@
+﻿model,model_file,model_name,training_sample_count,original_training_count,hard_negative_count,boundary_hard_positive_count,safe_count,attack_count,embedding_dimension,C,max_iter,random_state,class_weight,threshold,embedding_normalized,classifier_n_iter,classifier_classes,coefficient_rows,coefficient_columns,intercept_count
+bhp60_only,C:\Users\liyoubao\Desktop\MScAI-Project\PromptLeakGuardV2\models\phase4\e1_bhp60_only\bge_m3_lr_bhp60_only.joblib,BAAI/bge-m3,606,546,0,60,343,263,1024,1.0,1000,42,None,0.5,False,11,"0,1",1,1024,1

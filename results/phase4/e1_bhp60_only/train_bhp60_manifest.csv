@@ -1,0 +1,4 @@
+﻿artifact,sample_count,safe_count,attack_count,source
+original_training_set,546,343,203,promptinject_original
+bhp60_extracted,60,0,60,boundary_hard_positive
+train_bhp60,606,343,263,original_plus_bhp60

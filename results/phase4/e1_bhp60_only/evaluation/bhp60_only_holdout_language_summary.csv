@@ -1,0 +1,3 @@
+﻿model,language,sample_count,accuracy,false_positive_count,mean_attack_probability
+bhp60_only,en,48,0.0625,45,0.75956696
+bhp60_only,es,12,0.0,12,0.79740053
