@@ -1,0 +1,3 @@
+﻿actual_class,predicted_safe,predicted_attack,total
+Safe,2141,843,2984
+Attack,584,1403,1987

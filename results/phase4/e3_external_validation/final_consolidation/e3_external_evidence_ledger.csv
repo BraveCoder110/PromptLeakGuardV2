@@ -1,0 +1,7 @@
+﻿claim_id,claim,status
+E3-C1,"Independent external evaluation used 4,971 frozen samples after exact training-overlap exclusion.",supported
+E3-C2,Frozen external performance includes 71.29% accuracy and 70.65% Macro-F1.,supported
+E3-C3,External ROC-AUC is about 0.8006 with bootstrap uncertainty quantified.,supported
+E3-C4,Errors occur on both Safe and Attack classes.,supported
+E3-C5,Diagnostic review identifies both target-aligned failures and task/label-semantics mismatch.,supported_with_scope_limit
+E3-C6,"Task5-C percentages estimate prevalence across all 1,427 external errors.",NOT_SUPPORTED

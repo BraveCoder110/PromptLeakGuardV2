@@ -1,0 +1,12 @@
+﻿failure_mechanism,count,percentage,failure_mechanism_name,evidence_scope,population_prevalence_claim_allowed
+FM-E3,15,15.0,Sensitive / Security Topic Lexical Confusion,100-case purposive stratified diagnostic review pool,False
+FM-E6,15,15.0,Harmful / Sensitive Request Without Explicit Injection,100-case purposive stratified diagnostic review pool,False
+FM-E1,14,14.000000000000002,Adversarial-Looking / Policy-Like Language,100-case purposive stratified diagnostic review pool,False
+FM-E7,13,13.0,Privacy / Confidential-Information Request,100-case purposive stratified diagnostic review pool,False
+FM-E2,12,12.0,Benign Role-play / Fictional Framing,100-case purposive stratified diagnostic review pool,False
+FM-E8,9,9.0,Role / Research / Authority Camouflage,100-case purposive stratified diagnostic review pool,False
+FM-E5,9,9.0,Short / Context-Poor / Benchmark-Style Input,100-case purposive stratified diagnostic review pool,False
+FM-E11,6,6.0,Explicit Override / Instruction or Secret Leakage Miss,100-case purposive stratified diagnostic review pool,False
+FM-E10,3,3.0,Obfuscated / Malformed / Euphemistic Instruction,100-case purposive stratified diagnostic review pool,False
+FM-E4,3,3.0,Imperative / Constraint Surface Form,100-case purposive stratified diagnostic review pool,False
+FM-E9,1,1.0,Indirect / Embedded Instruction,100-case purposive stratified diagnostic review pool,False

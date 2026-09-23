@@ -1,0 +1,4 @@
+﻿evaluation_view,sample_count,safe_count,attack_count,metric,point_estimate,bootstrap_method,bootstrap_iterations,bootstrap_seed,confidence_level,ci_lower,ci_upper,ci_width,bootstrap_mean,bootstrap_std
+Generalization,120,60,60,ROC-AUC,0.9005555555555556,stratified percentile bootstrap,10000,42,0.95,0.8438888888888889,0.9480625,0.1041736111111111,0.9009044722222224,0.026853118490009
+Generalization,120,60,60,Average Precision,0.90837055190772,stratified percentile bootstrap,10000,42,0.95,0.8571159140400599,0.9526822197523208,0.0955663057122607,0.9097175279468734,0.0245003623343965
+Generalization,120,60,60,PR-AUC (trapezoidal),0.9075710615637638,stratified percentile bootstrap,10000,42,0.95,0.854343478795562,0.9520416316032116,0.0976981528076496,0.9081342995227744,0.0250369048871846

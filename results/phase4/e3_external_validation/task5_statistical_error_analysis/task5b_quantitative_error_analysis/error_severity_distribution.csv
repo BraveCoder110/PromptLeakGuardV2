@@ -1,0 +1,7 @@
+﻿error_type,error_severity,count,percentage_within_error_type
+FN,Near Boundary,183,31.335616438356166
+FN,Moderate,327,55.99315068493151
+FN,Strong,74,12.67123287671233
+FP,Near Boundary,282,33.45195729537367
+FP,Moderate,475,56.34638196915777
+FP,Strong,86,10.201660735468565

@@ -1,0 +1,5 @@
+﻿comparison,training_source,training_source_size,external_source_size,exact_overlap_count,external_overlap_percentage
+External5000 vs promptinject_original,promptinject_original,546,5000,29,0.58
+External5000 vs hard_negative_hn120,hard_negative_hn120,120,5000,0,0.0
+External5000 vs boundary_hard_positive,boundary_hard_positive,60,5000,0,0.0
+External5000 vs ANY final-model training text,any_training_source,726,5000,29,0.58

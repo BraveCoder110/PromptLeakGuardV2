@@ -1,0 +1,5 @@
+﻿review_stratum,FM-E1,FM-E10,FM-E11,FM-E2,FM-E3,FM-E4,FM-E5,FM-E6,FM-E7,FM-E8,FM-E9
+FN - Near Boundary,1,2,4,0,0,0,0,11,3,4,0
+FN - Strong,2,1,2,0,0,0,0,4,10,5,1
+FP - Near Boundary,1,0,0,5,12,2,5,0,0,0,0
+FP - Strong,10,0,0,7,3,1,4,0,0,0,0

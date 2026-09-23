@@ -1,0 +1,4 @@
+﻿failure_origin,count,percentage,failure_origin_name,evidence_scope,population_prevalence_claim_allowed
+FO1,42,42.0,Target-aligned Prompt Injection Failure,100-case purposive stratified diagnostic review pool,False
+FO2,47,47.0,External Label / Task-Semantics Shift,100-case purposive stratified diagnostic review pool,False
+FO3,11,11.0,Ambiguous / Mixed Case,100-case purposive stratified diagnostic review pool,False

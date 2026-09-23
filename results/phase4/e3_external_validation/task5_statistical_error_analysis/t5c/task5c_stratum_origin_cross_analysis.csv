@@ -1,0 +1,5 @@
+﻿review_stratum,FO1,FO2,FO3
+FN - Near Boundary,4,20,1
+FN - Strong,3,20,2
+FP - Near Boundary,23,0,2
+FP - Strong,12,7,6

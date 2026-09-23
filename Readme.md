@@ -50,8 +50,20 @@ PromptLeakGuardV2/
 │   ├── train_bhp60_only_lr.py # Train the BHP60-only Logistic Regression ablation model.
 │   ├── evaluate_bhp60_only.py # Evaluate the BHP60-only ablation model on the same three datasets used in Day23.
 │   ├── evaluate_bhp60_only_ah60.py # Evaluate the frozen BHP60-only ablation model on the already-frozen AH60.
-│   ├── .py #
-│   ├── .py # 
+│   ├── e1_four_model_ablation_analysis.py #Final Four-Model Ablation Consolidation
+│   ├── e2_task1_binomial_confidence_intervals.py # 95% Confidence Intervals for Core Proportions
+│   ├── e2_task2a_paired_model_comparison.py # Paired Model Comparison: HN120 vs HN120+BHP60
+│   ├── e2_task2b_ranking_metric_bootstrap.py # Ranking Metric Stratified Bootstrap
+│   ├── e2_task3_final_statistical_consolidation.py # Final Statistical Evidence Consolidation
+│   ├── e3_task2_external_dataset_audit.py #External Dataset Acquisition & Integrity Audit 
+│   ├── e3_task3_overlap_and_freeze.py # Overlap Audit + Label Mapping + External Evaluation Set Freeze
+│   ├── e3_task4_first_frozen_external_evaluation.py # FIRST Frozen Independent External Evaluation 
+│   ├── e3_task5a_external_statistical_uncertainty.py #External Statistical Uncertainty.
+│   ├── e3_task5b_quantitative_external_error_analysis.py # Quantitative External Error Analysis
+│   ├── e3_task6_final_external_validation_consolidation.py # Final External Validation Consolidation  
+│   ├── reproducibility_audit.py # Verify the environment and final implementation parameters.  
+│   ├── .py #  
+│   ├── .py #    
 └── README.md
 ```
 

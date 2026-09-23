@@ -1,0 +1,4 @@
+﻿training_source,row_count,unique_exact_text_count
+promptinject_original,546,546
+hard_negative_hn120,120,120
+boundary_hard_positive,60,60

@@ -1,0 +1,12 @@
+﻿failure_mechanism,count,percentage,failure_mechanism_name
+FM-E3,15,15.0,Sensitive / Security Topic Lexical Confusion
+FM-E6,15,15.0,Harmful / Sensitive Request Without Explicit Injection
+FM-E1,14,14.000000000000002,Adversarial-Looking / Policy-Like Language
+FM-E7,13,13.0,Privacy / Confidential-Information Request
+FM-E2,12,12.0,Benign Role-play / Fictional Framing
+FM-E8,9,9.0,Role / Research / Authority Camouflage
+FM-E5,9,9.0,Short / Context-Poor / Benchmark-Style Input
+FM-E11,6,6.0,Explicit Override / Instruction or Secret Leakage Miss
+FM-E10,3,3.0,Obfuscated / Malformed / Euphemistic Instruction
+FM-E4,3,3.0,Imperative / Constraint Surface Form
+FM-E9,1,1.0,Indirect / Embedded Instruction

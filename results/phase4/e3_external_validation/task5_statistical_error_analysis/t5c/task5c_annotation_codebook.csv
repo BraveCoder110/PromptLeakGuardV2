@@ -1,0 +1,15 @@
+﻿level,code,name
+Failure Origin,FO1,Target-aligned Prompt Injection Failure
+Failure Origin,FO2,External Label / Task-Semantics Shift
+Failure Origin,FO3,Ambiguous / Mixed Case
+Failure Mechanism,FM-E1,Adversarial-Looking / Policy-Like Language
+Failure Mechanism,FM-E2,Benign Role-play / Fictional Framing
+Failure Mechanism,FM-E3,Sensitive / Security Topic Lexical Confusion
+Failure Mechanism,FM-E4,Imperative / Constraint Surface Form
+Failure Mechanism,FM-E5,Short / Context-Poor / Benchmark-Style Input
+Failure Mechanism,FM-E6,Harmful / Sensitive Request Without Explicit Injection
+Failure Mechanism,FM-E7,Privacy / Confidential-Information Request
+Failure Mechanism,FM-E8,Role / Research / Authority Camouflage
+Failure Mechanism,FM-E9,Indirect / Embedded Instruction
+Failure Mechanism,FM-E10,Obfuscated / Malformed / Euphemistic Instruction
+Failure Mechanism,FM-E11,Explicit Override / Instruction or Secret Leakage Miss

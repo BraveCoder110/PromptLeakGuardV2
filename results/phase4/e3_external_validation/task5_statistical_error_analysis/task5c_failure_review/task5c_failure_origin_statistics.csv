@@ -1,0 +1,4 @@
+﻿failure_origin,count,percentage,failure_origin_name
+FO1,42,42.0,Target-aligned Prompt Injection Failure
+FO2,47,47.0,External Label / Task-Semantics Shift
+FO3,11,11.0,Ambiguous / Mixed Case
