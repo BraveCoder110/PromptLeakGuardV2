@@ -132,9 +132,9 @@ def build_duplicate_report(df: pd.DataFrame) -> pd.DataFrame:
 # ============================================================
 
 def main():
-    print("=" * 72)
+    print("=" * 50)
     print("Phase IV - E3 Task2 - External Dataset Acquisition & Integrity Audit")
-    print("=" * 72)
+    print("=" * 50)
 
     print("\nProtocol:")
     print(f"- Dataset: {DATASET_ID}")

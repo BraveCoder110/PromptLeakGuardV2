@@ -496,9 +496,9 @@ def create_summary(
 # ============================================================
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print("D27 Tk1 - Threshold Sweep")
-    print("=" * 72)
+    print("=" * 50)
 
     day17_file = find_existing_file(
         DAY17_CANDIDATES,

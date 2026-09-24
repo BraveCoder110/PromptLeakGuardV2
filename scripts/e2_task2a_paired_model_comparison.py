@@ -642,9 +642,9 @@ def write_manifest(inputs: dict[str, Path]) -> None:
 # ============================================================
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print("Phase IV - E2 Task2-A - Paired Model Comparison")
-    print("=" * 72)
+    print("=" * 50)
 
     inputs = {
         key: find_input(key)

@@ -256,9 +256,9 @@ def save_manifest_before_inference(
 # ============================================================
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print("Phase IV - E3 Task4 - FIRST Frozen External Evaluation")
-    print("=" * 72)
+    print("=" * 50)
 
     require_file(EXTERNAL_FILE, "Frozen E3 external evaluation set")
     require_file(MODEL_FILE, "Frozen Day23 HN120+BHP60 model")
@@ -683,9 +683,9 @@ this first-run record.
     # --------------------------------------------------------
     # Console report
     # --------------------------------------------------------
-    print("\n" + "=" * 72)
+    print("\n" + "=" * 50)
     print("FIRST FROZEN EXTERNAL RESULT")
-    print("=" * 72)
+    print("=" * 50)
 
     print("\nConfusion matrix:")
     print(f"- TN: {tn}")

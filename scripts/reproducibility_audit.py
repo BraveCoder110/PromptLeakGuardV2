@@ -26,9 +26,9 @@ def package_version(name):
         return "NOT INSTALLED"
 
 
-print("=" * 72)
+print("=" * 50)
 print("PromptLeakGuard - Paper Reproducibility Audit")
-print("=" * 72)
+print("=" * 50)
 
 # ---------------------------------------------------------------------
 # 1. Runtime environment
@@ -213,6 +213,6 @@ else:
     print("Bundle is not dictionary-based.")
 
 
-print("\n" + "=" * 72)
+print("\n" + "=" * 50)
 print("Reproducibility audit completed.")
-print("=" * 72)
+print("=" * 50)

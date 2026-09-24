@@ -428,9 +428,9 @@ def create_markdown_summary(
 # ============================================================
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print("D29 Tk1 - Build Final Error Set")
-    print("=" * 72)
+    print("=" * 50)
 
     input_file = find_input_file()
 

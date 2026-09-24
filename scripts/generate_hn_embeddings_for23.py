@@ -161,9 +161,9 @@ def generate_embeddings(
 
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print("D23 Generate HN120 + BHP60 Training Embeddings")
-    print("=" * 72)
+    print("=" * 50)
 
     df = load_and_validate_csv(INPUT_FILE)
 

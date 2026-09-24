@@ -170,9 +170,9 @@ def generate_embeddings(
 
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print("D25 Generate AHC120 Embeddings")
-    print("=" * 72)
+    print("=" * 50)
 
     input_file = find_input_file()
     df = load_and_validate_csv(input_file)

@@ -418,9 +418,9 @@ def evaluate_model(
 ) -> dict:
     require_file(MODEL_FILE)
 
-    print("\n" + "=" * 72)
+    print("\n" + "=" * 50)
     print(f"Evaluating model: {MODEL_VARIANT}")
-    print("=" * 72)
+    print("=" * 50)
 
     bundle = joblib.load(MODEL_FILE)
 
@@ -731,9 +731,9 @@ def main() -> None:
     RESULT_DIR.mkdir(parents=True, exist_ok=True)
     DETAIL_DIR.mkdir(parents=True, exist_ok=True)
 
-    print("=" * 72)
+    print("=" * 50)
     print("D23 T4 - Evaluate HN120 + BHP60 Model")
-    print("=" * 72)
+    print("=" * 50)
 
     original_df, original_embeddings = load_original_test()
     holdout_df, holdout_embeddings = load_holdout()
@@ -766,9 +766,9 @@ def main() -> None:
         "hn_holdout_false_positive_count",
     ]
 
-    print("\n" + "=" * 72)
+    print("\n" + "=" * 50)
     print("D23 T4 completed successfully.")
-    print("=" * 72)
+    print("=" * 50)
     print(summary_df[display_columns].to_string(index=False))
     print(f"\nEvaluation summary: {SUMMARY_FILE.resolve()}")
     print(f"Detailed files:     {DETAIL_DIR.resolve()}")

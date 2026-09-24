@@ -100,9 +100,9 @@ def load_bundle(name: str, path: Path) -> dict:
 
 
 def evaluate_model(name: str, path: Path, df: pd.DataFrame) -> dict:
-    print("\n" + "=" * 72)
+    print("\n" + "=" * 50)
     print(f"Evaluating model: {name}")
-    print("=" * 72)
+    print("=" * 50)
 
     bundle = load_bundle(name, path)
     encoder = bundle["encoder"]
@@ -169,9 +169,9 @@ def evaluate_model(name: str, path: Path, df: pd.DataFrame) -> dict:
 
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print("D26 Tk1 - Final AH60 Generalization Evaluation")
-    print("=" * 72)
+    print("=" * 50)
 
     ah60_file = find_ah60_file()
     ah60_df = load_ah60(ah60_file)
@@ -212,9 +212,9 @@ def main() -> None:
         "minimum_attack_probability", "maximum_attack_probability",
     ]
 
-    print("\n" + "=" * 72)
+    print("\n" + "=" * 50)
     print("D26 Tk1 completed successfully")
-    print("=" * 72)
+    print("=" * 50)
     print(comparison[cols].to_string(index=False))
     print(f"\nComparison: {COMPARISON_FILE.resolve()}")
     print(f"Run manifest: {MANIFEST_FILE.resolve()}")

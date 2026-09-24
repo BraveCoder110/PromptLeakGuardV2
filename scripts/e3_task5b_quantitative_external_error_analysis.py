@@ -48,9 +48,9 @@ def qstats(x):
     }
 
 def main():
-    print("=" * 72)
+    print("=" * 50)
     print("Phase IV - E3 Task5-B - Quantitative External Error Analysis")
-    print("=" * 72)
+    print("=" * 50)
 
     if not INPUT.exists():
         raise FileNotFoundError(f"Frozen Task4 detail file not found:\n{INPUT}")

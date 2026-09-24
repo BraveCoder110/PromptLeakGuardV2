@@ -204,9 +204,9 @@ def validate_training_reference(
 # ============================================================
 
 def main():
-    print("=" * 72)
+    print("=" * 50)
     print("Phase IV - E3 Task3 - Overlap Audit, Label Mapping & Set Freeze")
-    print("=" * 72)
+    print("=" * 50)
 
     # Create output directory before writing any Task3 artifacts
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)

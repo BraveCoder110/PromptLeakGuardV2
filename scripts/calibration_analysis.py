@@ -870,9 +870,9 @@ def save_manifest(
 # ============================================================
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print("D28 - Calibration Analysis")
-    print("=" * 72)
+    print("=" * 50)
 
     day17_file = find_existing_file(
         DAY17_CANDIDATES,

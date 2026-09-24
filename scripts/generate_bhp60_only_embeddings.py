@@ -177,9 +177,9 @@ def generate_embeddings(
 
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print("Phase IV - E1 Task2 - Generate BHP60-only BGE-M3 Embeddings")
-    print("=" * 72)
+    print("=" * 50)
 
     df = load_and_validate_csv(INPUT_FILE)
 

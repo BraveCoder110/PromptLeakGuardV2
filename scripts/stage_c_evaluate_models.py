@@ -444,9 +444,9 @@ def evaluate_one_model(
     )
     require_file(model_path)
 
-    print("\n" + "=" * 72)
+    print("\n" + "=" * 50)
     print(f"Under evaluation：{variant}")
-    print("=" * 72)
+    print("=" * 50)
 
     bundle = joblib.load(model_path)
     encoder = bundle["encoder"]
@@ -743,9 +743,9 @@ def evaluate_one_model(
 def main() -> None:
     RESULT_DIR.mkdir(parents=True, exist_ok=True)
 
-    print("=" * 72)
+    print("=" * 50)
     print("Day 20 Stage C：Unified evaluation of four models")
-    print("=" * 72)
+    print("=" * 50)
 
     original_df, original_embeddings = (
         load_original_test()
@@ -778,9 +778,9 @@ def main() -> None:
         encoding="utf-8-sig",
     )
 
-    print("\n" + "=" * 72)
+    print("\n" + "=" * 50)
     print("✅ Stage C Done")
-    print("=" * 72)
+    print("=" * 50)
 
     display_columns = [
         "model",

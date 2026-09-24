@@ -274,9 +274,9 @@ def create_markdown_report(
 
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print("D25 Calculate AHC120 Cosine Similarity")
-    print("=" * 72)
+    print("=" * 50)
 
     df, embeddings = load_inputs()
     print(f"Candidate samples: {len(df)}")

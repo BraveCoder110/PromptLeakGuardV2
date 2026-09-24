@@ -676,9 +676,9 @@ def create_markdown_summary(
 # ============================================================
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print("D27 Tk3-A - Probability Distribution Analysis")
-    print("=" * 72)
+    print("=" * 50)
 
     day17_file = find_existing_file(
         DAY17_CANDIDATES,

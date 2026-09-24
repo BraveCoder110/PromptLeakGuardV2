@@ -48,9 +48,9 @@ def normalize_text(series):
 
 
 def main():
-    print("=" * 72)
+    print("=" * 50)
     print("Phase IV - E1 Task1 - Build BHP60-only Training Set")
-    print("=" * 72)
+    print("=" * 50)
 
     if not ORIGINAL_TRAIN_FILE.exists():
         raise FileNotFoundError(
@@ -257,9 +257,9 @@ def main():
     # --------------------------------------------------------
     # 7. Final report
     # --------------------------------------------------------
-    print("\n" + "=" * 72)
+    print("\n" + "=" * 50)
     print("Validation result")
-    print("=" * 72)
+    print("=" * 50)
     print(f"Original samples:      {len(original_out)}")
     print(f"BHP60 samples:         {len(bhp_out)}")
     print(f"Final training size:   {len(final_df)}")

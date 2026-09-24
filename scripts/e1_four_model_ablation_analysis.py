@@ -612,9 +612,9 @@ def build_manifest():
 
 
 def main():
-    print("=" * 72)
+    print("=" * 50)
     print("Phase IV - E1 Task5 - Final Four-Model Ablation Consolidation")
-    print("=" * 72)
+    print("=" * 50)
 
     d23, d26, bhp_std, bhp_ah = load_inputs()
     validate_model_sets(d23, d26, bhp_std, bhp_ah)

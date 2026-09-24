@@ -657,9 +657,9 @@ def write_manifest() -> None:
 # ============================================================
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print("Phase IV - E2 Task1 - Wilson 95% Confidence Intervals")
-    print("=" * 72)
+    print("=" * 50)
 
     print(f"\nFrozen input: {INPUT_FILE.resolve()}")
 

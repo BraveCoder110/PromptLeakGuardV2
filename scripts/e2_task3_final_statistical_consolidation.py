@@ -60,9 +60,9 @@ def fmt_ci(est, lo, hi):
 
 
 def main():
-    print("=" * 72)
+    print("=" * 50)
     print("Phase IV - E2 Task3 - Final Statistical Evidence Consolidation")
-    print("=" * 72)
+    print("=" * 50)
 
     for p in [TASK1_FILE, TASK2A_FILE, TASK2B_FILE]:
         require(p)

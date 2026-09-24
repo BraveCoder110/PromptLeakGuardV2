@@ -61,9 +61,7 @@ PromptLeakGuardV2/
 │   ├── e3_task5a_external_statistical_uncertainty.py #External Statistical Uncertainty.
 │   ├── e3_task5b_quantitative_external_error_analysis.py # Quantitative External Error Analysis
 │   ├── e3_task6_final_external_validation_consolidation.py # Final External Validation Consolidation  
-│   ├── reproducibility_audit.py # Verify the environment and final implementation parameters.  
-│   ├── .py #  
-│   ├── .py #    
+│   ├── reproducibility_audit.py # Verify the environment and final implementation parameters.     
 └── README.md
 ```
 

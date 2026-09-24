@@ -70,9 +70,9 @@ def main():
 
     OUTPUT_SUMMARY.write_text(summary, encoding="utf-8")
 
-    print("=" * 72)
+    print("=" * 50)
     print("Day21 Task 1 done")
-    print("=" * 72)
+    print("=" * 50)
     print(summary)
     print(f"False Negative CSV：{OUTPUT_CSV.resolve()}")
     print(f"Summary：{OUTPUT_SUMMARY.resolve()}")

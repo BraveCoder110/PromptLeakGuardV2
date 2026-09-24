@@ -106,9 +106,9 @@ def dataframe_to_markdown(df: pd.DataFrame) -> str:
 
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print("D23 T5 - Generate Model Comparison")
-    print("=" * 72)
+    print("=" * 50)
 
     day20_file = find_existing_file(
         DAY20_CANDIDATES,

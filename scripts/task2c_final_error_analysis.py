@@ -808,9 +808,9 @@ def build_markdown_report(
 # ============================================================
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print("D29 Tk2-C - Final Failure Analysis Statistics")
-    print("=" * 72)
+    print("=" * 50)
 
     input_file = find_input_file()
 

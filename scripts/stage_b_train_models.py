@@ -220,9 +220,9 @@ hn120/hn240/hn300 are appended with the corresponding Hard Negative after the or
 
     safe_count, attack_count = get_class_count(y_train)
 
-    print("\n" + "=" * 72)
+    print("\n" + "=" * 50)
     print(f"Model is being trained：{variant}")
-    print("=" * 72)
+    print("=" * 50)
     print(f"Total number of training sets：{len(y_train)}")
     print(f"Safe quantity：{safe_count}")
     print(f"Attack Quantity：{attack_count}")
@@ -284,9 +284,9 @@ hn120/hn240/hn300 are appended with the corresponding Hard Negative after the or
 
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print("Day 20 Stage B：train 4 models")
-    print("=" * 72)
+    print("=" * 50)
 
     x_original, y_original = load_original_training_data()
 
@@ -317,9 +317,9 @@ def main() -> None:
         encoding="utf-8-sig",
     )
 
-    print("\n" + "=" * 72)
+    print("\n" + "=" * 50)
     print("✅ Stage B done")
-    print("=" * 72)
+    print("=" * 50)
     print(summary_df.to_string(index=False))
     print(
         f"\nSave the training list to:"

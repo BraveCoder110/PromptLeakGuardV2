@@ -538,9 +538,9 @@ def main() -> None:
         selection_reason=reason,
     )
 
-    print("=" * 72)
+    print("=" * 50)
     print("✅ Stage D 完成")
-    print("=" * 72)
+    print("=" * 50)
     print(
         analysed_df[
             [

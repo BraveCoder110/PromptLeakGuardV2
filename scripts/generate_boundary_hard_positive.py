@@ -365,9 +365,9 @@ def build_summary(
 
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print("D22：Boundary Hard Positive,Template and Candidate Data Generation")
-    print("=" * 72)
+    print("=" * 50)
 
     day21_df = load_and_validate_day21_file(DAY21_FN_FILE)
     template_df = pd.DataFrame(BOUNDARY_TEMPLATES)

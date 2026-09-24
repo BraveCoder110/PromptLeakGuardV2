@@ -183,9 +183,9 @@ def train_model(
 
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print(" D23 T3 - Train HN120 + BHP60 Model")
-    print("=" * 72)
+    print("=" * 50)
 
     x_train, y_train = load_and_validate_training_data()
 

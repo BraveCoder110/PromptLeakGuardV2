@@ -236,9 +236,9 @@ def train_model(
 
 
 def main() -> None:
-    print("=" * 72)
+    print("=" * 50)
     print("Phase IV - E1 Task3 - Train BHP60-only Logistic Regression")
-    print("=" * 72)
+    print("=" * 50)
 
     x_train, y_train = load_and_validate_training_data()
 

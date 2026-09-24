@@ -370,9 +370,9 @@ def write_manifest(benign_file: Path, ah60_file: Path):
 # ============================================================
 
 def main():
-    print("=" * 72)
+    print("=" * 50)
     print("Phase IV - E2 Task2-B - Ranking Metric Stratified Bootstrap")
-    print("=" * 72)
+    print("=" * 50)
 
     benign_file = find_frozen_file(
         BENIGN_CANDIDATES,
