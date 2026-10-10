@@ -28,13 +28,13 @@ def train_and_evaluate_lr(train_npy_path, test_npy_path, train_parquet_path, tes
         print(f"❌ 数据加载失败: {e}")
         return
 
-    print(f"✅ 训练集形状: {X_train.shape}, 测试集形状: {X_test.shape}")
+    print(f"训练集形状: {X_train.shape}, 测试集形状: {X_test.shape}")
 
     # 2. 训练 Logistic Regression
     print("🤖 正在训练 Logistic Regression 模型...")
     model = LogisticRegression(max_iter=1000, random_state=42)
     model.fit(X_train, y_train)
-    print("✅ 模型训练完成！")
+    print("模型训练完成！")
 
     # 3. 预测
     print("🔮 正在生成预测结果...")

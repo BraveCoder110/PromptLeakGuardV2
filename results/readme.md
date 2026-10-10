@@ -1,4 +1,1 @@
-day20_hard_negative_split.csv 是由 day20_prepare_data.py 脚本划分的数据
-
-day20目录来源于day20_task2_build_nested_subsets.py
-
+The day20 directory originates from build_nested_subsets.py

@@ -35,7 +35,7 @@ Recommended candidate: **hn120**
 
 Reason:
 
-当前没有模型同时达到全部成功标准。该模型只是诊断性trade-off候选，不能直接认定为最终模型。
+Currently, no model meets all the success criteria simultaneously. This model is merely a candidate representing a diagnostic trade-off and cannot be directly designated as the final model.
 
 Changes relative to baseline:
 

@@ -8,7 +8,7 @@ No model retraining, threshold tuning, sample deletion, or AH60 modification was
 
 ## Input
 
-- `C:\Users\liyoubao\Desktop\MScAI-Project\PromptLeakGuardV2\results\d26\data\hn120_bhp60_ah60_detail.csv`
+- `PromptLeakGuardV2\results\d26\data\hn120_bhp60_ah60_detail.csv`
 
 ## Core result
 

@@ -1,3 +1,3 @@
 ﻿figure_id,figure_name,png_file,svg_file,png_dpi,uses_ah60_for_threshold_tuning
-Figure 5,ROC Curve,C:\Users\liyoubao\Desktop\MScAI-Project\PromptLeakGuardV2\results\d27\performance_curves\figure5_roc_curve.png,C:\Users\liyoubao\Desktop\MScAI-Project\PromptLeakGuardV2\results\d27\performance_curves\figure5_roc_curve.svg,600,False
-Figure 6,Precision-Recall Curve,C:\Users\liyoubao\Desktop\MScAI-Project\PromptLeakGuardV2\results\d27\performance_curves\figure6_precision_recall_curve.png,C:\Users\liyoubao\Desktop\MScAI-Project\PromptLeakGuardV2\results\d27\performance_curves\figure6_precision_recall_curve.svg,600,False
+Figure 5,ROC Curve,PromptLeakGuardV2\results\d27\performance_curves\figure5_roc_curve.png,PromptLeakGuardV2\results\d27\performance_curves\figure5_roc_curve.svg,600,FALSE
+Figure 6,Precision-Recall Curve,PromptLeakGuardV2\results\d27\performance_curves\figure6_precision_recall_curve.png,PromptLeakGuardV2\results\d27\performance_curves\figure6_precision_recall_curve.svg,600,FALSE

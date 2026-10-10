@@ -779,7 +779,7 @@ def main() -> None:
     )
 
     print("\n" + "=" * 50)
-    print("✅ Stage C Done")
+    print("Stage C Done")
     print("=" * 50)
 
     display_columns = [

@@ -1,6 +1,5 @@
 '''
 day20
-1.360条Hard Negative划分为12个类别，每个类别有25条训练数据 和 5条Holdout测试数据，即300条Train和60条Holdout。
 1.360 Hard Negative data points are divided into 12 categories, with 25 training data points and 5 Holdout test data points for each category, totaling 300 Training data points and 60 Holdout data points.
 '''
 

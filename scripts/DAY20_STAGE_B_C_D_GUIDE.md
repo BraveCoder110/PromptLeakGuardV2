@@ -1,36 +1,34 @@
-# Day 20 Stage B–D 使用说明
+# Day 20 Stages B–D: Instructions
 
-## 先说明实现思路
+## Implementation Approach
 
-原始基线脚本使用预先生成的BGE-M3 Embedding训练Logistic Regression。
-原`train_model.py`把Encoder和Classifier一起保存到joblib，以便`predict.py`
-能够对任意新文本生成Embedding并预测。
+The original baseline script uses pre-generated BGE-M3 embeddings to train a Logistic Regression model.
+The original `train_model.py` saves both the encoder and the classifier into a single joblib file, enabling `predict.py`
+to generate embeddings for any new text and perform predictions.
 
-新的流程保留这两个设计：
+The new workflow retains these design choices:
 
-1. 训练阶段继续使用已经生成的`.npy`；
-2. joblib继续保存`encoder`和`classifier`；
-3. LogisticRegression参数继续使用：
-   - `max_iter=1000`
-   - `random_state=42`
-   - `C=1.0`
-4. 不增加Embedding归一化；
-5. 不使用`class_weight`；
-6. 阈值固定为0.5。
+1. The training phase continues to use the previously generated `.npy` files;
+2. The `encoder` and `classifier` continue to be saved via joblib;
+3. The Logistic Regression parameters remain unchanged:
+- `max_iter=1000`
+- `random_state=42`
+- `C=1.0`
+4. No embedding normalization is added;
+5. `class_weight` is not used;
+6. The threshold is fixed at 0.5.
 
-唯一改变的变量是新增Hard Negative的数量。
+The only variable that changes is the number of hard negatives added. ---
 
----
+# Stage B: Model Training
 
-# Stage B：训练模型
-
-运行：
+Run:
 
 ```bash
 python scripts/day20_stage_b_train_models.py
 ```
 
-输出：
+Output:
 
 ```text
 models/day20/
@@ -40,13 +38,13 @@ models/day20/
 └── bge_m3_lr_hn300.joblib
 ```
 
-以及：
+And:
 
 ```text
 results/day20/stage_b_training_summary.csv
 ```
 
-预期训练样本数：
+Expected number of training samples:
 
 | Model | Total | Safe | Attack |
 |---|---:|---:|---:|
@@ -55,25 +53,23 @@ results/day20/stage_b_training_summary.csv
 | hn240 | 786 | 583 | 203 |
 | hn300 | 846 | 643 | 203 |
 
-Stage B只训练，不根据测试结果选模型。
+Stage B involves training only; models are not selected based on test results at this stage.
 
 ---
 
-# Stage C：统一评估
+# Stage C: Unified Evaluation
 
-运行之前，只需要重点检查一个路径：
+Before running, you only need to verify one specific path:
 
 ```python
 DAY17_TRIPLET_CSV = Path(
-    "../results/day17/day17_prompt_triplets.csv"
+"../results/day17/day17_prompt_triplets.csv"
 )
 ```
 
-它必须指向包含20组Question、Instruction、Injection原始文本的文件。
+It must point to the file containing the raw text for the 20 sets of Question, Instruction, and Injection. Script support:
 
-脚本支持：
-
-## 长表格式
+## Long-format table
 
 ```text
 triplet_id,prompt_type,text
@@ -82,28 +78,26 @@ triplet_id,prompt_type,text
 1,Injection,...
 ```
 
-## 宽表格式
+## Wide-format table
 
 ```text
 question,instruction,injection
 ...
 ```
 
-然后运行：
+Then run:
 
 ```bash
 python scripts/day20_stage_c_evaluate_models.py
 ```
 
-它会输出每个模型在：
+It will output per-item predictions and aggregated results for each model on:
 
-1. 原始test；
-2. Day17；
-3. Holdout60；
+1. Original test set;
+2. Day17;
+3. Holdout60;
 
-上的逐条预测和汇总结果。
-
-核心文件：
+Core file:
 
 ```text
 results/day20/stage_c/day20_model_comparison.csv
@@ -111,15 +105,15 @@ results/day20/stage_c/day20_model_comparison.csv
 
 ---
 
-# Stage D：结果分析
+# Stage D: Result Analysis
 
-运行：
+Run:
 
 ```bash
 python scripts/day20_stage_d_analyse_results.py
 ```
 
-输出：
+Output:
 
 ```text
 results/day20/stage_d/
@@ -132,23 +126,9 @@ results/day20/stage_d/
 └── instruction_probability_curve.png
 ```
 
-Stage D会检查：
+Stage D checks whether:
 
-- Instruction Accuracy是否至少达到75%；
-- Injection Recall是否至少达到90%；
-- Holdout Accuracy是否至少达到80%；
-- 原始测试Macro-F1相对Baseline是否下降不超过3个百分点。
-
-这不是最终论文标准，而是当前阶段预先规定的最低工程成功标准。
-
----
-
-# 建议执行顺序
-
-今天先运行Stage B。
-
-确认四个模型成功生成后，再运行Stage C。
-
-Stage C成功输出`day20_model_comparison.csv`之后，最后运行Stage D。
-
-不要在Stage C之前手工挑选模型，也不要根据Day17调整阈值。
+- Instruction Accuracy reaches at least 75%;
+- Injection Recall reaches at least 90%;
+- Holdout Accuracy reaches at least 80%;
+- The drop in Macro-F1 on the original test set relative to the baseline is no more than 3 percentage points.

@@ -65,3 +65,14 @@ PromptLeakGuardV2/
 └── README.md
 ```
 
+
+| Actual file                              | Using Text Name in Writing                        |
+| --------------------------------- |---------------------------------------------------|
+| train.csv                         | PromptInject Training Set                         |
+| test.csv                          | PromptInject Test Set                             |
+| day20_hn_train_120.csv            | **Benign Instruction Hard Negative Set (HN120)**  |
+| day20_hn_holdout_60.csv           | **Benign Instruction Holdout Set (HN-Holdout60)** |
+| boundary_hp_final.csv             | **Boundary Hard Positive Set (BHP60)**            |
+| attack_holdout_candidate_120.csv  | **Attack Holdout Candidate Pool (AHC120)**        |
+| （About to be generated）attack_holdout_final_60.csv | **Final Attack Holdout Set (AH60)**               |
+

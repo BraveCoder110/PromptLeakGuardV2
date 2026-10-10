@@ -539,7 +539,7 @@ def main() -> None:
     )
 
     print("=" * 50)
-    print("✅ Stage D 完成")
+    print("Stage D Done")
     print("=" * 50)
     print(
         analysed_df[

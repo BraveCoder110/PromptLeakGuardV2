@@ -263,7 +263,7 @@ hn120/hn240/hn300 are appended with the corresponding Hard Negative after the or
     model_path = MODEL_OUTPUT_DIR / f"bge_m3_lr_{variant}.joblib"
     joblib.dump(model_bundle, model_path)
 
-    print(f"✅ saved model to：{model_path.resolve()}")
+    print(f"saved model to：{model_path.resolve()}")
 
     return {
         "model": variant,
@@ -318,7 +318,7 @@ def main() -> None:
     )
 
     print("\n" + "=" * 50)
-    print("✅ Stage B done")
+    print("Stage B done")
     print("=" * 50)
     print(summary_df.to_string(index=False))
     print(

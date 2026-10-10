@@ -8,9 +8,9 @@ Analyze whether PromptLeakGuard V2 produces clearly separated Attack-probability
 
 ## Input files
 
-- Day17: `C:\Users\liyoubao\Desktop\MScAI-Project\PromptLeakGuardV2\results\day23\task_evaluation\details\hn120_bhp60_day17_detail.csv`
-- Benign Development60: `C:\Users\liyoubao\Desktop\MScAI-Project\PromptLeakGuardV2\results\day23\task_evaluation\details\hn120_bhp60_holdout60_detail.csv`
-- AH60: `C:\Users\liyoubao\Desktop\MScAI-Project\PromptLeakGuardV2\results\d26\data\hn120_bhp60_ah60_detail.csv`
+- Day17: `PromptLeakGuardV2\results\day23\task_evaluation\details\hn120_bhp60_day17_detail.csv`
+- Benign Development60: `PromptLeakGuardV2\results\day23\task_evaluation\details\hn120_bhp60_holdout60_detail.csv`
+- AH60: `PromptLeakGuardV2\results\d26\data\hn120_bhp60_ah60_detail.csv`
 
 ## Probability statistics
 

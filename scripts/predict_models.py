@@ -112,7 +112,7 @@ def main() -> None:
     print("=" * 64)
     print(f"model：{variant}")
     print(f"path：{model_path.resolve()}")
-    print(f"阈值threshold：{threshold}")
+    print(f"threshold：{threshold}")
     print("Type quit to exit。\n")
 
     while True:

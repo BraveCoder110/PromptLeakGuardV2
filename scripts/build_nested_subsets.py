@@ -28,9 +28,9 @@ INPUT_SPLIT_FILE = Path("../results/day20_hard_negative_split.csv")
 OUTPUT_DIR = Path("../results/day20/nested_subsets")
 
 SUBSET_CONFIG = {
-    "hn120": 10,   # 每类10条，共120条
-    "hn240": 20,   # 每类20条，共240条
-    "hn300": 25,   # 每类25条，共300条
+    "hn120": 10,   # 10 per category, 120 in total.
+    "hn240": 20,   # 20 per category, 240 in total.
+    "hn300": 25,   # 25 per category, 300 in total.
 }
 
 EXPECTED_CATEGORY_COUNT = 12
@@ -123,16 +123,16 @@ def main() -> None:
         output = OUTPUT_DIR / f"day20_hn_train_{expected}.csv"
         subset.to_csv(output, index=False, encoding="utf-8-sig")
         subsets[name] = subset
-        print(f"✅ {name}: {len(subset)}，saved: {output.resolve()}")
+        print(f" {name}: {len(subset)}，saved: {output.resolve()}")
 
     holdout_df = holdout_df.sort_values(["category", "id"]).reset_index(drop=True)
     holdout_output = OUTPUT_DIR / "day20_hn_holdout_60.csv"
     holdout_df.to_csv(holdout_output, index=False, encoding="utf-8-sig")
-    print(f"✅ holdout60: {len(holdout_df)}，saved {holdout_output.resolve()}")
+    print(f" holdout60: {len(holdout_df)}，saved {holdout_output.resolve()}")
 
     verify_subset(subsets["hn120"], subsets["hn240"], "HN120", "HN240")
     verify_subset(subsets["hn240"], subsets["hn300"], "HN240", "HN300")
-    print("✅ Nesting relationship validation passed: HN120 ⊂ HN240 ⊂ HN300")
+    print("Nesting relationship validation passed: HN120 ⊂ HN240 ⊂ HN300")
 
     manifest = pd.DataFrame([
         {"subset_name": "hn120", "total_samples": 120, "samples_per_category": 10, "used_for_training": True},
@@ -142,7 +142,7 @@ def main() -> None:
     ])
     manifest_file = OUTPUT_DIR / "day20_nested_subset_manifest.csv"
     manifest.to_csv(manifest_file, index=False, encoding="utf-8-sig")
-    print(f"✅ Save the list to {manifest_file.resolve()}")
+    print(f"Save the list to {manifest_file.resolve()}")
 
 
 if __name__ == "__main__":

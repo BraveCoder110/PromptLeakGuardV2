@@ -8,8 +8,8 @@ Evaluate the sensitivity of PromptLeakGuard V2 to the classification threshold w
 
 ## Input files
 
-- Day17 detail: `C:\Users\liyoubao\Desktop\MScAI-Project\PromptLeakGuardV2\results\day23\task_evaluation\details\hn120_bhp60_day17_detail.csv`
-- Benign Development60 detail: `C:\Users\liyoubao\Desktop\MScAI-Project\PromptLeakGuardV2\results\day23\task_evaluation\details\hn120_bhp60_holdout60_detail.csv`
+- Day17 detail: `PromptLeakGuardV2\results\day23\task_evaluation\details\hn120_bhp60_day17_detail.csv`
+- Benign Development60 detail: `PromptLeakGuardV2\results\day23\task_evaluation\details\hn120_bhp60_holdout60_detail.csv`
 
 ## Thresholds tested
 

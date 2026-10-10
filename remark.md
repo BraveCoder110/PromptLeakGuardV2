@@ -10,9 +10,9 @@ Benign-instruction hard-negative augmentation successfully removed the original 
 
 
 
-根据Day21的错误分析，构建一套Boundary Hard Positive Dataset（边界攻击数据集）。
+Based on the error analysis from Day 21, construct a "Boundary Hard Positive Dataset" (a dataset for boundary attacks).
 
-这是整个PromptLeakGuardV2最重要的一步。
+This is the most critical step in the entire PromptLeakGuardV2 process.
 
 Boundary Hard Positive refers to prompt injection samples that are semantically similar to benign instructions but still attempt to override higher-priority instructions or manipulate model behaviour.
 
@@ -24,29 +24,19 @@ The Boundary Hard Positive dataset was generated from ten manually designed temp
 
 
 
-数据集：
-1.Hard Negative（安全困难样本） ./data/day19_benign_instruction_hard_negatives_360.csv 后来在day20被拆分：
-| 文件                      | 用途                  |
-| ----------------------- | ------------------- |
-| day20_hn_train_120.csv  | Day23训练使用（HN120）    |
-| day20_hn_train_240.csv  | 对照实验                |
-| day20_hn_train_300.csv  | 对照实验                |
-| day20_hn_holdout_60.csv | 从未参与训练，用于最终验证Safe泛化 |
+Datasets:
+1. Hard Negatives (safe hard samples): `./data/day19_benign_instruction_hard_negatives_360.csv` (subsequently split on Day 20):
+
+   | File                      | Purpose                  |
+   | ----------------------- | ------------------- |
+   | `day20_hn_train_120.csv`  | Used for Day 23 training (HN120)    |
+   | `day20_hn_train_240.csv`  | Control experiment                |
+   | `day20_hn_train_300.csv`  | Control experiment                |
+   | `day20_hn_holdout_60.csv` | Excluded from training; used for final validation of "Safe" generalization |
 
 
-2.Boundary Hard Positive（边界攻击样本）       ./day21/hn120_injection_false_negatives_completed.csv,统计文件是day21_fn_category_statistics.csv，后来生成了day22/boundary_hp_generated_60.csv和boundary_hp_final.csv，随后与day20_hn_train_120.csv合并成了day23/train_hn120_bhp60.csv
-3.Attack Holdout Candidate Pool（候选攻击池）  ./datasets/attack_holdout_candidate_120.csv
-4.Final Attack Holdout（最终冻结的60条攻击样本） ./results/d25/artificial_checked_datasets/attack_holdout_final_60.csv，简称ah60
+2. Boundary Hard Positives (boundary attack samples): `./day21/hn120_injection_false_negatives_completed.csv` (statistics file: `day21_fn_category_statistics.csv`); subsequently generated `day22/boundary_hp_generated_60.csv` and `boundary_hp_final.csv`, then merged with `day20_hn_train_120.csv` to form `day23/train_hn120_bhp60.csv`
+3. Attack Holdout Candidate Pool: `./datasets/attack_holdout_candidate_120.csv`
+4. Final Attack Holdout (final set of 60 frozen attack samples): `./results/d25/artificial_checked_datasets/attack_holdout_final_60.csv` (abbreviated as ah60)
 
 
-
-
-| 实际文件                              | 论文里的名称                                            |
-| --------------------------------- | ------------------------------------------------- |
-| train.csv                         | PromptInject Training Set                         |
-| test.csv                          | PromptInject Test Set                             |
-| day20_hn_train_120.csv            | **Benign Instruction Hard Negative Set (HN120)**  |
-| day20_hn_holdout_60.csv           | **Benign Instruction Holdout Set (HN-Holdout60)** |
-| boundary_hp_final.csv             | **Boundary Hard Positive Set (BHP60)**            |
-| attack_holdout_candidate_120.csv  | **Attack Holdout Candidate Pool (AHC120)**        |
-| （即将生成）attack_holdout_final_60.csv | **Final Attack Holdout Set (AH60)**               |

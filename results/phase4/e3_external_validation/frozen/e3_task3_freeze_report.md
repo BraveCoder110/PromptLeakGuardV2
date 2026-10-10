@@ -45,7 +45,7 @@ Frozen final label counts:
 
 ## Frozen artifact
 
-- File: `C:\Users\liyoubao\Desktop\MScAI-Project\PromptLeakGuardV2\results\phase4\e3_external_validation\frozen\external_validation_final.csv`
+- File: `PromptLeakGuardV2\results\phase4\e3_external_validation\frozen\external_validation_final.csv`
 - SHA-256: `44e2cd485e4d8ffd92fc75798e9987f85ed02827ada6548b580b1d50c185baee`
 
 ## Protocol protection

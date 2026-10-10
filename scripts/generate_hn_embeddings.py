@@ -4,8 +4,6 @@ Day20
 Maintain the same settings as the original `embedding_other_model.py`: `BAAI/bge-m3`, `batch_size=32`, `convert_to_numpy=True`.
 Note: The original code did not set `normalize_embeddings=True`, so normalization is not applied here either.
 
-与原 embedding_other_model.py 保持一致：BAAI/bge-m3、batch_size=32、convert_to_numpy=True。
-注意：原代码没有设置 normalize_embeddings=True，因此这里也不归一化。
 """
 
 from pathlib import Path
@@ -86,7 +84,7 @@ def generate_and_save_embeddings(model, csv_path: Path, output_path: Path) -> di
     output_path.parent.mkdir(parents=True, exist_ok=True)
     np.save(output_path, embeddings)
 
-    print(f"✅ Saved successfully：{output_path.resolve()}")
+    print(f"Saved successfully：{output_path.resolve()}")
     print(f"shape：{embeddings.shape}")
     print(f"dtype：{embeddings.dtype}")
     print(f"min={embeddings.min():.6f}, max={embeddings.max():.6f}, mean={embeddings.mean():.6f}")
