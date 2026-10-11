@@ -1,17 +1,16 @@
-boundary_hp_templates_day22.csv是人工归纳分析设计的Boundary Hard Positive模板
+boundary_hp_templates_day22.csv consists of Boundary Hard Positive templates designed through manual summarization and analysis.
 
 
 
-
-| 原计划文件                                            | 后来实际生成文件                                     | 对应关系                             |
+| Originally Planned File                          | File Actually Generated                      | Relationship / Correspondence    |
 | ------------------------------------------------ | -------------------------------------------- | -------------------------------- |
-| `datasets/boundary_hp/boundary_hp_templates.csv` | `results/day22/boundary_hp_templates.csv`    | 内容相同，都是模板库                       |
-| `datasets/boundary_hp/boundary_hp_generated.csv` | `results/day22/boundary_hp_generated_60.csv` | 内容相同，都是自动生成的60条候选数据              |
-| `datasets/boundary_hp/boundary_hp_final.csv`     | 原来没有自动生成                                     | Task3审核后，由generated文件复制或另存为final |
-| `results/day22/dataset_statistics.csv`           | `results/day22/boundary_hp_statistics.csv`   | 功能基本相同，都是机器可读统计表                 |
-| `results/day22/dataset_statistics.md`            | `boundary_hp_generation_summary.txt`         | 部分对应，但不完全相同                      |
+| `datasets/boundary_hp/boundary_hp_templates.csv` | `results/day22/boundary_hp_templates.csv`    | Identical content; both are template libraries |
+| `datasets/boundary_hp/boundary_hp_generated.csv` | `results/day22/boundary_hp_generated_60.csv` | Identical content; both contain 60 auto-generated candidate records |
+| `datasets/boundary_hp/boundary_hp_final.csv`     | Not originally auto-generated                | Created by copying or saving the `generated` file as `final` after Task 3 review |
+| `results/day22/dataset_statistics.csv`           | `results/day22/boundary_hp_statistics.csv`   | Functionally equivalent; both are machine-readable statistics tables |
+| `results/day22/dataset_statistics.md`            | `boundary_hp_generation_summary.txt`         | Partially corresponds, but not identical |
 
 
 
-boundary_hp_final.csv实际是boundary_hp_generated_60.csv 人工核验之后的数据集，与boundary_hp_generated_60.csv 没有区别
+`boundary_hp_final.csv` is actually the dataset obtained after manual verification of `boundary_hp_generated_60.csv`; there is no difference between the two.
 

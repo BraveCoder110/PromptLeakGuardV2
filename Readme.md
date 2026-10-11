@@ -1,6 +1,8 @@
 Python Version：3.14
 The model generated in Version 1 performed is not good during the subsequent generalization validation phase; furthermore, the initial directory structure lacked clarity. Consequently, an upgrade to Version 2 was undertaken here.
 
+---
+
 ```
 PromptLeakGuardV2/
 ├── data/   Data from the original PromptLeakGuard project
@@ -65,6 +67,24 @@ PromptLeakGuardV2/
 └── README.md
 ```
 
+---
+
+### D11–D20 Program
+| Project Work | Section |
+|---|---|
+| MiniLM + LR | Baseline Method |
+| Confusion Matrix | Initial Evaluation |
+| FN Analysis | Error Analysis |
+| Multi-Encoder Comparison | Encoder Selection |
+| BGE-M3 selection | Experimental Configuration |
+| Real Prompt Testing | Motivation / Failure Discovery |
+| Question/Instruction/Injection | Diagnostic Evaluation |
+| Safe Instruction Failure | Problem Motivation |
+| HN concept | Methodology |
+| HN120 | Hard-Negative Refinement |
+| Stage A/B/C | Experimental Protocol |
+
+---
 
 | Actual file                              | Using Text Name in Writing                        |
 | --------------------------------- |---------------------------------------------------|
@@ -75,4 +95,7 @@ PromptLeakGuardV2/
 | boundary_hp_final.csv             | **Boundary Hard Positive Set (BHP60)**            |
 | attack_holdout_candidate_120.csv  | **Attack Holdout Candidate Pool (AHC120)**        |
 | （About to be generated）attack_holdout_final_60.csv | **Final Attack Holdout Set (AH60)**               |
+
+
+---
 

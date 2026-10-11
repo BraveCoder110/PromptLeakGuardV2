@@ -1,6 +1,5 @@
 """
 Analyze the injections that HN120 missed to determine what the Hard Positive should cover.
-分析HN120漏检的Injection，找出Hard Positive应该覆盖什么。
 
 """
 from pathlib import Path

@@ -3,6 +3,8 @@ Day23
 Regenerate embeddings for the merged 726 training data samples; the configuration for this file matches that of `generate_hn_embeddings.py`.
 Generate BGE-M3 embeddings for the complete HN120 + BHP60 training dataset.
 
+Original training data (546 records) + HN data (120 records) + BHP data (60 records) = 726
+
 Input:
     ../results/day23/train_hn120_bhp60.csv
 
