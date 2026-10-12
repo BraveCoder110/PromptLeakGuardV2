@@ -40,6 +40,4 @@ This document consolidates frozen results only. No retraining, threshold tuning,
 
 Hard-negative training strongly improved benign instruction handling but reduced attack recall. Boundary hard-positive training restored Day17 injection performance and substantially improved Frozen AH60 recall relative to HN120 while retaining high benign accuracy. The final Frozen AH60 recall remains incomplete; the evidence therefore supports improved generalization rather than complete robustness.
 
-## Research Integrity Note
-
-Frozen AH60 is retained as final generalization evidence and must not be used to redesign samples, retrain the reported final model, or select a new operating threshold for that same reported evaluation.
+* ** Frozen AH60 is retained as final generalization evidence and must not be used to redesign samples, retrain the reported final model, or select a new operating threshold for that same reported evaluation.**

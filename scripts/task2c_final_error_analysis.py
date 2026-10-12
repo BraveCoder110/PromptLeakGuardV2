@@ -28,7 +28,7 @@ It performs:
 6. Failure mechanism x boundary cross-analysis.
 7. Attack category x failure mechanism cross-analysis.
 8. A compact final statistics table.
-9. A paper-oriented Markdown report.
+9. A Markdown File.
 """
 
 from __future__ import annotations

@@ -3,8 +3,7 @@ D25
 Generate BGE-M3 embeddings for the manually approved Attack Holdout Candidate Pool (AHC120).
 
 Input candidates searched in order:
-1. ../datasets/attack_holdout_candidate_120.csv
-2. ../results/d25/attack_holdout_candidate_120.csv
+1. ../datasets/attack_holdout_candidate_120.csv  -- A new dataset that was not used for training, Day 21 failure analysis, BHP template design, threshold selection, or model selection.
 
 Output:
 ../results/embeddings_data/d25/

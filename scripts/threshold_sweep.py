@@ -23,7 +23,7 @@ HN120+BHP60 model and changes the decision threshold.
 
 Expected input detail files
 ---------------------------
-Day17: 兼容day23目录，可直接去day23找：
+Day17: Compatible with the day23 directory; you can go directly to day23 to find it:
     hn120_bhp60_day17_detail.csv
 
 Benign Development60:

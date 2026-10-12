@@ -19,7 +19,7 @@ This script:
    - Reliability Diagram (Figure 7)
    - Bin-level calibration details
    - Summary statistics
-   - Markdown report
+   - Markdown File
    - Manifest
 
 Important validity note
@@ -709,7 +709,7 @@ def create_reliability_diagram(
 
 
 # ============================================================
-# 8. Markdown report
+# 8. Markdown File
 # ============================================================
 
 def create_markdown_report(

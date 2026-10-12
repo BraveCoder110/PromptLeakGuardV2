@@ -36,4 +36,3 @@ Analyze whether PromptLeakGuard V2 produces clearly separated Attack-probability
 - Strong overlap in quartiles suggests that a single threshold may not cleanly separate Safe and Attack.
 - A substantial negative AH60-vs-Day17 Injection shift suggests a generalization/distribution shift on unseen attacks.
 
-No figure is generated in Task3-A. Visualization is reserved for Task3-B.

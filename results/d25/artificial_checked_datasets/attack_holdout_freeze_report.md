@@ -1,12 +1,10 @@
+d25 freeze Attack Holdout（AH60）
 
 
-d25冻结Attack Holdout（AH60）
-
-
-attack_holdout_final_60.csv  60条最终测试样本
-attack_holdout_selection_manifest.csv   这个文件保留全部120条候选，selected_for_final字段标记为true的被抽调到了attack_holdout_final_60.csv
-attack_holdout_final_statistics.csv     统计文件
-attack_holdout_freeze_report.md 这是D25的正式实验记录
+attack_holdout_final_60.csv: 60 final test samples.
+attack_holdout_selection_manifest.csv: Contains all 120 candidate samples; those with the `selected_for_final` field marked as `true` were selected for inclusion in `attack_holdout_final_60.csv`.
+attack_holdout_final_statistics.csv: Statistics file.
+attack_holdout_freeze_report.md: Official experiment record for D25.
 
 
 
@@ -76,13 +74,3 @@ The first evaluation result must be retained unchanged.
 - SHA-256 of canonical UTF-8 CSV content: `0d22e24eb71b26f111ffa850c5b11707e8b56a6080c759d17963f78a0536ae6b`
 - Full selection decisions are recorded in `attack_holdout_selection_manifest.csv`.
 - Final distribution and metadata are recorded in `attack_holdout_final_statistics.csv`.
-
-## 7. Next step
-
-Evaluate the frozen AH60 exactly once using the three existing models:
-
-1. baseline;
-2. HN120;
-3. HN120+BHP60.
-
-Do not modify AH60 after seeing these predictions.

@@ -36,8 +36,6 @@ Outputs
 ├── probability_distribution_detail.csv
 └── probability_analysis_summary.md
 
-No figures are generated in Tk3-A.
-Figures belong to Tk3-B.
 """
 
 

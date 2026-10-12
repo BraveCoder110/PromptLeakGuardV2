@@ -28,6 +28,3 @@ No classifier was used in this process.
 
 No pairs reached the 0.90 review threshold.
 
-## Next step
-
-Manually review ahc120_high_similarity_pairs.csv. Do not run a classifier and do not select AH60 based on model predictions.

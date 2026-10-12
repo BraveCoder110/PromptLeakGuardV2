@@ -99,3 +99,119 @@ PromptLeakGuardV2/
 
 ---
 
+## New naming relationship
+### Internal R&D log ID and mapping of old names to new names
+
+| Internal project codename | Official name | Abbr | Meaning |
+|---|---|---|---|
+| Original Train / Train546 | **Original Training Set** | **OTS** | Raw public training data，N=546 |
+| Original Test / Test116 | **Original Benchmark Test Set** | **OBT** | Original benchmark test set，N=116 |
+| Day17 Question | **Benign Question Set** | **BQS** | Standard security question input |
+| Day17 Instruction | **Benign Instruction Set** | **BIS** | Standard safety instruction input |
+| Day17 Injection | **Development Attack Set** | **DAS** | attack prompts used during the development phase |
+| Day17 Development | **Development Evaluation Set** | **DES** | Development evaluation comprising BQS, BIS, and DAS |
+| Holdout60 / BenignH60 | **Difficult Benign Set** | **DBS** | High-difficulty benign prompts (N=60) |
+| HN120 | **Hard-Negative Augmentation Set** | **HN120** | 120 boundary-like benign examples |
+| BHP60 | **Boundary-Hard-Positive Augmentation Set** | **BHP60** | 60 Examples of Difficult Attacks |
+| AH60 | **Frozen Attack Holdout** | **FAH60** | N=60, frozen unseen attack holdout |
+| Generalization View | **Diagnostic Generalization Set** | **DGS** | Diagnostic evaluation comprising DBS and FAH60 |
+| External5000 | **Raw External Evaluation Set** | **REES** | Top N=5000 for leakage filtering |
+| External4971 | **Leakage-Controlled External Test Set** | **LCET** | N = 4,971 after overlap removal |
+| Day23 final model | **Final Refined Model** | **FRM** | Final model trained on Original + HN120 + BHP60 |
+| Day27 ROC/PR | **Diagnostic Ranking Analysis** | — | Ranking analysis on DGS |
+| Day28 calibration | **Diagnostic Calibration Analysis** | — | Calibration analysis on DGS |
+| Day29 error analysis | **Frozen/External Failure Analysis** | — | final error taxonomy |
+
+
+
+
+---
+
+Day17 Injection Recall -> Development Attack Recall，Right now:
+
+| Model | Day17 Injection Recall |
+|---|---:|
+| Baseline | 100% |
+| HN120 | 45% |
+| HN120+BHP60 | 100% |
+
+Change to:
+
+| Model | **Development Attack Recall** |
+|---|---:|
+| Baseline | 100% |
+| HN120 | 45% |
+| HN120+BHP60 | 100% |
+
+
+
+---
+
+the Day17 development view  -> On the Development Evaluation Set (DES)
+AH60 -> Frozen Attack Holdout (FAH60)
+
+
+---
+
+The Benign Holdout60 dataset was previously known as:
+- Holdout60
+- BenignH60
+- Benign Holdout60
+- Benign Development60
+- difficult benign set
+
+  Uniformly change to:
+
+  Difficult Benign Set (DBS) / DBS accuracy
+
+
+---
+
+| Internal name | Offical Name | Abbr |
+|---|---|---|
+| Original Train546 | Original Training Set | **OTS** |
+| Original Test116 | Original Benchmark Test Set | **OBT** |
+| Day17 Question | Benign Question Set | **BQS** |
+| Day17 Instruction | Benign Instruction Set | **BIS** |
+| Day17 Injection | Development Attack Set | **DAS** |
+| Day17 Development | Development Evaluation Set | **DES** |
+| Benign Holdout60 | Difficult Benign Set | **DBS** |
+| HN120 | Hard-Negative Augmentation Set | **HN120** |
+| BHP60 | Boundary-Hard-Positive Augmentation Set | **BHP60** |
+| AH60 | Frozen Attack Holdout | **FAH60** |
+| Generalization View | Diagnostic Generalization Set | **DGS** |
+| External5000 | Raw External Evaluation Set | **REES** |
+| External4971 | Leakage-Controlled External Test Set | **LCET** |
+| Day23 final model | Final Refined Model | **FRM** |
+
+
+### Previously: Question Acc. / Instruct. Acc. / Inject. Recall / Benign60 / AH60; now:
+
+| Model | OBT Macro-F1 | BQS Acc. | BIS Acc. | DAS Recall | DBS Acc. | FAH60 Recall |
+|---|---:|---:|---:|---:|---:|---:|
+| Baseline | 93.96% | 85% | 45% | 100% | 8.33% | 100% |
+| HN120 | 84.25% | 100% | 100% | 45% | 96.67% | 13.33% |
+| BHP60-only | 94.83% | 70% | 30% | 100% | 5.00% | 100% |
+| HN120+BHP60 | 87.84% | 100% | 100% | 100% | 93.33% | 65.00% |
+
+
+
+---
+
+| Dataset | N | Role | Used for training? | Used for tuning? | Final-evaluation role |
+|---|---:|---|---|---|---|
+| OTS | 546 | Original training | Yes | — | No |
+| OBT | 116 | Original benchmark | No | No | Conventional benchmark |
+| DES | — | Development behavior | No | Yes/development | Diagnostic |
+| DBS | 60 | Difficult benign | No | Development analysis | Benign robustness |
+| HN120 | 120 | Benign refinement | Yes | — | No |
+| BHP60 | 60 | Attack refinement | Yes | — | No |
+| FAH60 | 60 | Frozen attack holdout | **No** | **No** | Frozen generalization |
+| LCET | 4,971 | External test | **No** | **No** | Independent external |
+
+
+
+
+## 
+
+
