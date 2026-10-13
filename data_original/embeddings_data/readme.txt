@@ -1,0 +1,1 @@
+The *.npy files in this directory come from version 1 (PromptLeakGuard/outputs/embeddings_data/).

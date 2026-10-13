@@ -1,0 +1,19 @@
+{
+  "version": "2026-10-13-SVM-DBS-FAH-V1",
+  "interpretation": "Exploratory post-Day29 classifier comparison. Do not overwrite frozen publication results.",
+  "plg_root": "PromptLeakGuardV2",
+  "v2_root": "PromptLeakGuardV2",
+  "encoder": "BAAI/bge-m3",
+  "embedding_normalized": true,
+  "verification_min_cosine": 0.9999999403953552,
+  "test_split_tuning": false,
+  "classification_rule": "attack probability >= 0.5",
+  "input_files_sha256": {
+    "PromptLeakGuardV2\\data_original\\embeddings_data\\train_embeddings_bgeM3.npy": "24d5367c403c27bfa428cd8db7b27d30f07011529f6d568c4149e094d3080143",
+    "PromptLeakGuardV2\\data_original\\embeddings_data\\test_embeddings_bgeM3.npy": "7dfe6bbff1e828656f1f8650ad8412fb6699a459664cad0d632bfe2fbcf7cdde",
+    "PromptLeakGuardV2\\data_original\\train.parquet": "2e10bc7ab30f542c97e4e83e2a5683000b5057d25ec10908784c631d44124c04",
+    "PromptLeakGuardV2\\data_original\\test.parquet": "39ac797cabc157eeed58435a08593b2952bb6cb16fc394a2d383f447cc7b246e",
+    "PromptLeakGuardV2\\results\\day20\\nested_subsets\\day20_hn_holdout_60.csv": "aa215b03fcbaded65c797f15de85fdb92713e6b0c86f44272c91107857eab904",
+    "PromptLeakGuardV2\\results\\d26\\data\\hn120_bhp60_ah60_detail.csv": "49d0ed689fec26fdbd3a368c3ce9b32c8358fb017d7c741954a6cd1eff2cc070"
+  }
+}
