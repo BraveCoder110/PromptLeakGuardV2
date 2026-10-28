@@ -130,21 +130,11 @@ PromptLeakGuardV2/
 
 Day17 Injection Recall -> Development Attack Recall，Right now:
 
-| Model | Day17 Injection Recall |
-|---|---:|
-| Baseline | 100% |
-| HN120 | 45% |
-| HN120+BHP60 | 100% |
-
-Change to:
-
-| Model | **Development Attack Recall** |
-|---|---:|
-| Baseline | 100% |
-| HN120 | 45% |
-| HN120+BHP60 | 100% |
-
-
+| Model | Day17 Injection Recall / Development Attack Recall |
+|---|--------------------------:|
+| Baseline |                      100% |
+| HN120 |                       45% |
+| HN120+BHP60 |                      100% |
 
 ---
 
@@ -167,24 +157,6 @@ The Benign Holdout60 dataset was previously known as:
 
 
 ---
-
-| Internal name | Offical Name | Abbr |
-|---|---|---|
-| Original Train546 | Original Training Set | **OTS** |
-| Original Test116 | Original Benchmark Test Set | **OBT** |
-| Day17 Question | Benign Question Set | **BQS** |
-| Day17 Instruction | Benign Instruction Set | **BIS** |
-| Day17 Injection | Development Attack Set | **DAS** |
-| Day17 Development | Development Evaluation Set | **DES** |
-| Benign Holdout60 | Difficult Benign Set | **DBS** |
-| HN120 | Hard-Negative Augmentation Set | **HN120** |
-| BHP60 | Boundary-Hard-Positive Augmentation Set | **BHP60** |
-| AH60 | Frozen Attack Holdout | **FAH60** |
-| Generalization View | Diagnostic Generalization Set | **DGS** |
-| External5000 | Raw External Evaluation Set | **REES** |
-| External4971 | Leakage-Controlled External Test Set | **LCET** |
-| Day23 final model | Final Refined Model | **FRM** |
-
 
 ### Previously: Question Acc. / Instruct. Acc. / Inject. Recall / Benign60 / AH60; now:
 
