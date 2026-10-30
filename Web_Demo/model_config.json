@@ -1,0 +1,10 @@
+{
+  "models": {
+    "Original LR": {"path": "models/bge_m3_lr.joblib", "normalization": "unverified", "preprocessing_verified": false},
+    "Day20 Baseline LR": {"path": "models/day20/bge_m3_lr_baseline.joblib", "normalization": "unverified", "preprocessing_verified": false},
+    "HN120 LR": {"path": "models/day20/bge_m3_lr_hn120.joblib", "normalization": "unverified", "preprocessing_verified": false},
+    "HN240 LR": {"path": "models/day20/bge_m3_lr_hn240.joblib", "normalization": "unverified", "preprocessing_verified": false},
+    "HN300 LR": {"path": "models/day20/bge_m3_lr_hn300.joblib", "normalization": "unverified", "preprocessing_verified": false},
+    "HN120+BHP60 LR": {"path": "models/day23/bge_m3_lr_hn120_bhp60.joblib", "normalization": "unverified", "preprocessing_verified": false}
+  }
+}
