@@ -186,7 +186,7 @@ with gr.Blocks(title="PromptLeakGuard") as demo:
     summary = gr.Markdown()
     results = gr.Dataframe(headers=["Model", "Prediction", "Attack score", "Status"],
                            datatype=["str", "str", "str", "str"], interactive=False)
-    gr.Markdown("*Local research demo. Scores are estimates, not security guarantees.*")
+    # gr.Markdown("*Local research demo. Scores are estimates, not security guarantees.*")
     detect.click(lambda t, n: run(t, n, False), inputs=[prompt, selected], outputs=[summary, results])
     compare.click(lambda t, n: run(t, n, True), inputs=[prompt, selected], outputs=[summary, results])
     clear.click(lambda: ("", "", []), outputs=[prompt, summary, results])
