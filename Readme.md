@@ -1,7 +1,7 @@
 ### Version:
 Python Version：3.14-64 (Windows 11).
-The model generated in Version 1 performed is not good during the subsequent generalization validation phase; 
-furthermore, the initial directory structure lacked clarity. 
+The model generated in Version 1 performed is not good during the subsequent generalization validation phase;
+furthermore, the initial directory structure lacked clarity.
 Consequently, an upgrade to Version 2 was undertaken here.
 
 ---
