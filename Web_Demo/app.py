@@ -24,7 +24,7 @@ THRESHOLD = 0.5
 # An unverified model uses raw vectors provisionally and is marked as such.
 MODELS = {
     "Original LR": ("models/bge_m3_lr.joblib", "unverified"),
-    "Day20 Baseline LR": ("models/day20/bge_m3_lr_baseline.joblib", "unverified"),
+    "Baseline LR": ("models/day20/bge_m3_lr_baseline.joblib", "unverified"),
     "HN120 LR": ("models/day20/bge_m3_lr_hn120.joblib", "unverified"),
     "HN240 LR": ("models/day20/bge_m3_lr_hn240.joblib", "unverified"),
     "HN300 LR": ("models/day20/bge_m3_lr_hn300.joblib", "unverified"),
