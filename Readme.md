@@ -1,13 +1,17 @@
+### Version:
 Python Version：3.14-64 (Windows 11).
-The model generated in Version 1 performed is not good during the subsequent generalization validation phase; 
-furthermore, the initial directory structure lacked clarity. 
+The model generated in Version 1 performed is not good during the subsequent generalization validation phase;
+furthermore, the initial directory structure lacked clarity.
 Consequently, an upgrade to Version 2 was undertaken here.
 
+---
 
-For the software packages that may be required for this project, please refer to: ./requirements.txt
+### Packages:
+For the software packages that may be required for this project, please refer to:  `./requirements.txt`
 
+---
 
-Test Instructions：
+### Test Instructions：
 This project provides a test view.
 Please first download the `models` directory from https://huggingface.co/BraveCoder110/PromptLeakGuardV2 and use it to overwrite the local `./models` directory.
 Follow the instructions in `./Web_Demo/README.md` to run the program, and you will then be able to access the test interface.
@@ -15,6 +19,7 @@ Follow the instructions in `./Web_Demo/README.md` to run the program, and you wi
 
 ---
 
+### Structure
 ```
 PromptLeakGuardV2/
 ├── data/   Data from the original PromptLeakGuard project
