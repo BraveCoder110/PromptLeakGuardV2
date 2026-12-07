@@ -12,7 +12,7 @@ For the software packages that may be required for this project, please refer to
 ---
 
 ### Test Instructions：
-This project provides a test view.
+This project provides a simple test view.
 Please first download the `models` directory from https://huggingface.co/BraveCoder110/PromptLeakGuardV2 and use it to overwrite the local `./models` directory.
 Follow the instructions in `./Web_Demo/README.md` to run the program, and you will then be able to access the test interface.
 
