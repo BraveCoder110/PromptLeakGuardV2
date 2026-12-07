@@ -7,7 +7,7 @@ Consequently, an upgrade to Version 2 was undertaken here.
 ---
 
 ### Packages:
-For the software packages that may be required for this project, please refer to: ./requirements.txt
+For the software packages that may be required for this project, please refer to:  `./requirements.txt`
 
 ---
 
@@ -19,6 +19,7 @@ Follow the instructions in `./Web_Demo/README.md` to run the program, and you wi
 
 ---
 
+### Structure
 ```
 PromptLeakGuardV2/
 ├── data/   Data from the original PromptLeakGuard project
