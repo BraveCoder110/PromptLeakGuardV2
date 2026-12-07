@@ -7,9 +7,9 @@ This local Gradio web page uses your existing BGE-M3 + Logistic Regression `.job
 Open a terminal in PyCharm:
 
 ```powershell
-cd "~\PromptLeakGuardV2"
-python -m pip install -r Web_Demo\requirements.txt
-python Web_Demo\app.py
+cd "~/PromptLeakGuardV2"
+python -m pip install -r Web_Demo/requirements.txt
+python ./Web_Demo/app.py
 ```
 
 Open **http://127.0.0.1:7860** .
