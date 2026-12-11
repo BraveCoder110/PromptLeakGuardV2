@@ -22,7 +22,7 @@ Open **http://127.0.0.1:7860** .
 | **Attack example** | Fill the input with an instruction-override example. | Text appears; no prediction yet. |
 | **Model** | Choose a saved LR model. | e.g. `HN120 LR` or `Final HN120+BHP60 LR`. |
 | **Detect** | Run the selected model on your text. | `Safe` or `Attack`, attack probability, one result row. |
-| **Compare 3 models** | Run Day20 Baseline, HN120 and Final HN120+BHP60. | Three results rows, regardless of the Model dropdown. |
+| **Compare 3 models** | Run Baseline, HN120 and Final HN120+BHP60. | Three results rows, regardless of the Model dropdown. |
 | **Clear** | Clear input and results. | Blank text and output. |
 
 **Interpretation:** `Attack score >= 50%` is labeled **Attack**; otherwise **Safe**. A `Provisional` status means training-time normalization has not yet been verified, so do not cite live predictions as validated research metrics. Example model predictions can be wrong.
